@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CV_RESOURCE AUTHOR="" DATE="2025-11-13T23:24:38+01:00" VERSION="0.2"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv2.8.xsd">
+    <LANGUAGE LANG_DEF="http://cdb.iso.org/lg/CDB-00130975-001"
+        LANG_ID="und" LANG_LABEL="undetermined (und)"/>
+    <CONTROLLED_VOCABULARY CV_ID="UPOS_CV">
+        <DESCRIPTION LANG_REF="und"/>
+        <CV_ENTRY_ML CVE_ID="cveid_ea67b190-0eaa-4d63-bb0e-9b8d67ceffb9">
+            <CVE_VALUE DESCRIPTION="" LANG_REF="und">ADJ</CVE_VALUE>
+        </CV_ENTRY_ML>
+        <CV_ENTRY_ML CVE_ID="cveid_c2e6bf1b-28d1-43b0-86b4-4379d04a4d1f">
+            <CVE_VALUE DESCRIPTION="" LANG_REF="und">ADP</CVE_VALUE>
+        </CV_ENTRY_ML>
+        <CV_ENTRY_ML CVE_ID="cveid_2046f435-a326-4fce-9e21-c0fd95e31e94">
+            <CVE_VALUE DESCRIPTION="" LANG_REF="und">ADV</CVE_VALUE>
+        </CV_ENTRY_ML>
+        <CV_ENTRY_ML CVE_ID="cveid_bd8eebad-de1c-40d0-b3a3-4a6899e934c9">
+            <CVE_VALUE DESCRIPTION="" LANG_REF="und">AUX</CVE_VALUE>
+        </CV_ENTRY_ML>
+        <CV_ENTRY_ML CVE_ID="cveid_e78107a8-fae8-41ad-bc37-2664ba523fde">
+            <CVE_VALUE DESCRIPTION="" LANG_REF="und">SYM</CVE_VALUE>
+        </CV_ENTRY_ML>
+        <CV_ENTRY_ML CVE_ID="cveid_602abc85-07f9-4350-8ddf-df669b504cdc">
+            <CVE_VALUE DESCRIPTION="" LANG_REF="und">INTJ</CVE_VALUE>
+        </CV_ENTRY_ML>
+        <CV_ENTRY_ML CVE_ID="cveid_667f7b19-0064-4dd3-8f40-55fc551d9853">
+            <CVE_VALUE DESCRIPTION="" LANG_REF="und">CCONJ</CVE_VALUE>
+        </CV_ENTRY_ML>
+        <CV_ENTRY_ML CVE_ID="cveid_67bdfd64-5085-454d-a7c4-e2b031d714eb">
+            <CVE_VALUE DESCRIPTION="" LANG_REF="und">PUNCT</CVE_VALUE>
+        </CV_ENTRY_ML>
+        <CV_ENTRY_ML CVE_ID="cveid_fdf1b453-e864-4f42-b32d-95c8df12dbb9">
+            <CVE_VALUE DESCRIPTION="" LANG_REF="und">X</CVE_VALUE>
+        </CV_ENTRY_ML>
+        <CV_ENTRY_ML CVE_ID="cveid_c30476b9-3d85-42bf-8768-a6a0e974254e">
+            <CVE_VALUE DESCRIPTION="" LANG_REF="und">NOUN</CVE_VALUE>
+        </CV_ENTRY_ML>
+        <CV_ENTRY_ML CVE_ID="cveid_7432cd0b-89ab-44be-8509-954df1877846">
+            <CVE_VALUE DESCRIPTION="" LANG_REF="und">DET</CVE_VALUE>
+        </CV_ENTRY_ML>
+        <CV_ENTRY_ML CVE_ID="cveid_7b98c5c4-218f-495d-af8d-53418e4718bb">
+            <CVE_VALUE DESCRIPTION="" LANG_REF="und">PROPN</CVE_VALUE>
+        </CV_ENTRY_ML>
+        <CV_ENTRY_ML CVE_ID="cveid_b86c19de-915b-41dd-a24f-766b5b9944ad">
+            <CVE_VALUE DESCRIPTION="" LANG_REF="und">NUM</CVE_VALUE>
+        </CV_ENTRY_ML>
+        <CV_ENTRY_ML CVE_ID="cveid_4a28949d-a844-44e0-8989-c4e62774ba13">
+            <CVE_VALUE DESCRIPTION="" LANG_REF="und">VERB</CVE_VALUE>
+        </CV_ENTRY_ML>
+        <CV_ENTRY_ML CVE_ID="cveid_f2c3ab67-c35b-4432-8f18-0b83d29070e0">
+            <CVE_VALUE DESCRIPTION="" LANG_REF="und">PART</CVE_VALUE>
+        </CV_ENTRY_ML>
+        <CV_ENTRY_ML CVE_ID="cveid_3a201b62-5d69-4f99-8e81-b378d8fedff1">
+            <CVE_VALUE DESCRIPTION="" LANG_REF="und">PRON</CVE_VALUE>
+        </CV_ENTRY_ML>
+        <CV_ENTRY_ML CVE_ID="cveid_e713ca19-889d-44c2-9284-66cf83fd01e0">
+            <CVE_VALUE DESCRIPTION="" LANG_REF="und">SCONJ</CVE_VALUE>
+        </CV_ENTRY_ML>
+        <CV_ENTRY_ML CVE_ID="cveid_a712c8de-fb68-45a1-995f-5b261a1bad37">
+            <CVE_VALUE DESCRIPTION="" LANG_REF="und">_</CVE_VALUE>
+        </CV_ENTRY_ML>
+    </CONTROLLED_VOCABULARY>
+</CV_RESOURCE>

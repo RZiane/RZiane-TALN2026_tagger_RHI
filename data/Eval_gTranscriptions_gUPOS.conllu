@@ -1,0 +1,2343 @@
+# text = pwo e ministè finans pral mete yon fon a dispozisyon nou li pral pèmèt nou travay pandan kèlke jou bouche gwo twou yo e repare gran aks yo
+# source = 093f1e68-c5bc-46ad-9d6d-2b5cf0b0460a__1126606__1135735.csv
+# sent_id = sent_1
+1	pwo	_	NOUN	_	_	_	_	_	_
+2	e	_	CCONJ	_	_	_	_	_	_
+3	ministè	_	NOUN	_	_	_	_	_	_
+4	finans	_	NOUN	_	_	_	_	_	_
+5	pral	_	AUX	_	_	_	_	_	_
+6	mete	_	VERB	_	_	_	_	_	_
+7	yon	_	DET	_	_	_	_	_	_
+8	fon	_	NOUN	_	_	_	_	_	_
+9	a	_	ADP	_	_	_	_	_	_
+10	dispozisyon	_	NOUN	_	_	_	_	_	_
+11	nou	_	PRON	_	_	_	_	_	_
+12	li	_	PRON	_	_	_	_	_	_
+13	pral	_	AUX	_	_	_	_	_	_
+14	pèmèt	_	VERB	_	_	_	_	_	_
+15	nou	_	PRON	_	_	_	_	_	_
+16	travay	_	NOUN	_	_	_	_	_	_
+17	pandan	_	SCONJ	_	_	_	_	_	_
+18	kèlke	_	DET	_	_	_	_	_	_
+19	jou	_	NOUN	_	_	_	_	_	_
+20	bouche	_	VERB	_	_	_	_	_	_
+21	gwo	_	ADJ	_	_	_	_	_	_
+22	twou	_	NOUN	_	_	_	_	_	_
+23	yo	_	DET	_	_	_	_	_	_
+24	e	_	CCONJ	_	_	_	_	_	_
+25	repare	_	VERB	_	_	_	_	_	_
+26	gran	_	ADJ	_	_	_	_	_	_
+27	aks	_	NOUN	_	_	_	_	_	_
+28	yo	_	DET	_	_	_	_	_	_
+
+# text = men nou pral gade jis ki kote n ap ka rive avèk sa
+# source = 093f1e68-c5bc-46ad-9d6d-2b5cf0b0460a__1136292__1138891.csv
+# sent_id = sent_2
+1	men	_	CCONJ	_	_	_	_	_	_
+2	nou	_	PRON	_	_	_	_	_	_
+3	pral	_	AUX	_	_	_	_	_	_
+4	gade	_	VERB	_	_	_	_	_	_
+5	jis	_	ADV	_	_	_	_	_	_
+6	ki	_	PRON	_	_	_	_	_	_
+7	kote	_	NOUN	_	_	_	_	_	_
+8	n	_	PRON	_	_	_	_	_	_
+9	ap	_	AUX	_	_	_	_	_	_
+10	ka	_	AUX	_	_	_	_	_	_
+11	rive	_	VERB	_	_	_	_	_	_
+12	avèk	_	ADP	_	_	_	_	_	_
+13	sa	_	PRON	_	_	_	_	_	_
+
+# text = e an lide apwoksymatif de chif
+# source = 093f1e68-c5bc-46ad-9d6d-2b5cf0b0460a__1138891__1140224.csv
+# sent_id = sent_3
+1	e	_	CCONJ	_	_	_	_	_	_
+2	an	_	ADP	_	_	_	_	_	_
+3	lide	_	NOUN	_	_	_	_	_	_
+4	apwoksymatif	_	ADJ	_	_	_	_	_	_
+5	de	_	ADP	_	_	_	_	_	_
+6	chif	_	NOUN	_	_	_	_	_	_
+
+# text = nou te mande youn montan men premye premye tranch yo pral ban nou an ka rive anviwon de milyon de goud
+# source = 093f1e68-c5bc-46ad-9d6d-2b5cf0b0460a__1141473__1148274.csv
+# sent_id = sent_4
+1	nou	_	PRON	_	_	_	_	_	_
+2	te	_	AUX	_	_	_	_	_	_
+3	mande	_	VERB	_	_	_	_	_	_
+4	youn	_	DET	_	_	_	_	_	_
+5	montan	_	NOUN	_	_	_	_	_	_
+6	men	_	CCONJ	_	_	_	_	_	_
+7	premye	_	ADJ	_	_	_	_	_	_
+8	premye	_	ADJ	_	_	_	_	_	_
+9	tranch	_	NOUN	_	_	_	_	_	_
+10	yo	_	DET	_	_	_	_	_	_
+11	pral	_	AUX	_	_	_	_	_	_
+12	ban	_	VERB	_	_	_	_	_	_
+13	nou	_	PRON	_	_	_	_	_	_
+14	an	_	ADP	_	_	_	_	_	_
+15	ka	_	AUX	_	_	_	_	_	_
+16	rive	_	VERB	_	_	_	_	_	_
+17	anviwon	_	ADV	_	_	_	_	_	_
+18	de	_	DET	_	_	_	_	_	_
+19	milyon	_	NOUN	_	_	_	_	_	_
+20	de	_	ADP	_	_	_	_	_	_
+21	goud	_	NOUN	_	_	_	_	_	_
+
+# text = men de milyon d goud nou la pou di jou
+# source = 093f1e68-c5bc-46ad-9d6d-2b5cf0b0460a__1148999__1151176.csv
+# sent_id = sent_5
+1	men	_	CCONJ	_	_	_	_	_	_
+2	de	_	DET	_	_	_	_	_	_
+3	milyon	_	NOUN	_	_	_	_	_	_
+4	d	_	ADP	_	_	_	_	_	_
+5	goud	_	NOUN	_	_	_	_	_	_
+6	nou	_	PRON	_	_	_	_	_	_
+7	la	_	ADV	_	_	_	_	_	_
+8	pou	_	SCONJ	_	_	_	_	_	_
+9	di	_	DET	_	_	_	_	_	_
+10	jou	_	NOUN	_	_	_	_	_	_
+
+# text = kom n ap pale de chif e ou raple nou minis e kantite lajan
+# source = 093f1e68-c5bc-46ad-9d6d-2b5cf0b0460a__1151682__1156475.csv
+# sent_id = sent_6
+1	kom	_	PRON	_	_	_	_	_	_
+2	n	_	PRON	_	_	_	_	_	_
+3	ap	_	AUX	_	_	_	_	_	_
+4	pale	_	VERB	_	_	_	_	_	_
+5	de	_	ADP	_	_	_	_	_	_
+6	chif	_	NOUN	_	_	_	_	_	_
+7	e	_	CCONJ	_	_	_	_	_	_
+8	ou	_	PRON	_	_	_	_	_	_
+9	raple	_	VERB	_	_	_	_	_	_
+10	nou	_	PRON	_	_	_	_	_	_
+11	minis	_	NOUN	_	_	_	_	_	_
+12	e	_	CCONJ	_	_	_	_	_	_
+13	kantite	_	NOUN	_	_	_	_	_	_
+14	lajan	_	NOUN	_	_	_	_	_	_
+
+# text = wout e ponsonde mibalè a ap koute
+# source = 093f1e68-c5bc-46ad-9d6d-2b5cf0b0460a__1156694__1159951.csv
+# sent_id = sent_7
+1	wout	_	NOUN	_	_	_	_	_	_
+2	e	_	CCONJ	_	_	_	_	_	_
+3	ponsonde	_	NOUN	_	_	_	_	_	_
+4	mibalè	_	PROPN	_	_	_	_	_	_
+5	a	_	DET	_	_	_	_	_	_
+6	ap	_	AUX	_	_	_	_	_	_
+7	koute	_	VERB	_	_	_	_	_	_
+
+# text = wout ponsonde mibalè a nou siyen kontra avèk antrepriz la pou sèz milyon dola ameriken
+# source = 093f1e68-c5bc-46ad-9d6d-2b5cf0b0460a__1160947__1165807.csv
+# sent_id = sent_8
+1	wout	_	NOUN	_	_	_	_	_	_
+2	ponsonde	_	NOUN	_	_	_	_	_	_
+3	mibalè	_	PROPN	_	_	_	_	_	_
+4	a	_	DET	_	_	_	_	_	_
+5	nou	_	PRON	_	_	_	_	_	_
+6	siyen	_	VERB	_	_	_	_	_	_
+7	kontra	_	NOUN	_	_	_	_	_	_
+8	avèk	_	ADP	_	_	_	_	_	_
+9	antrepriz	_	NOUN	_	_	_	_	_	_
+10	la	_	DET	_	_	_	_	_	_
+11	pou	_	SCONJ	_	_	_	_	_	_
+12	sèz	_	DET	_	_	_	_	_	_
+13	milyon	_	NOUN	_	_	_	_	_	_
+14	dola	_	NOUN	_	_	_	_	_	_
+15	ameriken	_	ADJ	_	_	_	_	_	_
+
+# text = e se antrepriz ki te mwen chè la
+# source = 093f1e68-c5bc-46ad-9d6d-2b5cf0b0460a__1166836__1169148.csv
+# sent_id = sent_9
+1	e	_	CCONJ	_	_	_	_	_	_
+2	se	_	AUX	_	_	_	_	_	_
+3	antrepriz	_	NOUN	_	_	_	_	_	_
+4	ki	_	PRON	_	_	_	_	_	_
+5	te	_	AUX	_	_	_	_	_	_
+6	mwen	_	PRON	_	_	_	_	_	_
+7	chè	_	ADJ	_	_	_	_	_	_
+8	la	_	ADV	_	_	_	_	_	_
+
+# text = e se la avantaj apèldòf la paske lè w fè apèl a la konkirans
+# source = 093f1e68-c5bc-46ad-9d6d-2b5cf0b0460a__1169688__1174649.csv
+# sent_id = sent_10
+1	e	_	CCONJ	_	_	_	_	_	_
+2	se	_	AUX	_	_	_	_	_	_
+3	la	_	ADV	_	_	_	_	_	_
+4	avantaj	_	NOUN	_	_	_	_	_	_
+5	apèldòf	_	NOUN	_	_	_	_	_	_
+6	la	_	DET	_	_	_	_	_	_
+7	paske	_	SCONJ	_	_	_	_	_	_
+8	lè	_	SCONJ	_	_	_	_	_	_
+9	w	_	PRON	_	_	_	_	_	_
+10	fè	_	VERB	_	_	_	_	_	_
+11	apèl	_	NOUN	_	_	_	_	_	_
+12	a	_	ADP	_	_	_	_	_	_
+13	la	_	DET	_	_	_	_	_	_
+14	konkirans	_	NOUN	_	_	_	_	_	_
+
+# text = li leta ayisyen konn benefisye anpil paske si m k ap di w yo menm se yo k te mwen chè men sa k te pi chè a te monte karant milyon
+# source = 093f1e68-c5bc-46ad-9d6d-2b5cf0b0460a__1175240__1182564.csv
+# sent_id = sent_11
+1	li	_	PRON	_	_	_	_	_	_
+2	leta	_	NOUN	_	_	_	_	_	_
+3	ayisyen	_	ADJ	_	_	_	_	_	_
+4	konn	_	AUX	_	_	_	_	_	_
+5	benefisye	_	VERB	_	_	_	_	_	_
+6	anpil	_	ADV	_	_	_	_	_	_
+7	paske	_	SCONJ	_	_	_	_	_	_
+8	si	_	SCONJ	_	_	_	_	_	_
+9	m	_	PRON	_	_	_	_	_	_
+10	k	_	PRON	_	_	_	_	_	_
+11	ap	_	AUX	_	_	_	_	_	_
+12	di	_	VERB	_	_	_	_	_	_
+13	w	_	PRON	_	_	_	_	_	_
+14	yo	_	PRON	_	_	_	_	_	_
+15	menm	_	ADV	_	_	_	_	_	_
+16	se	_	AUX	_	_	_	_	_	_
+17	yo	_	PRON	_	_	_	_	_	_
+18	k	_	PRON	_	_	_	_	_	_
+19	te	_	AUX	_	_	_	_	_	_
+20	mwen	_	ADV	_	_	_	_	_	_
+21	chè	_	ADJ	_	_	_	_	_	_
+22	men	_	CCONJ	_	_	_	_	_	_
+23	sa	_	PRON	_	_	_	_	_	_
+24	k	_	PRON	_	_	_	_	_	_
+25	te	_	AUX	_	_	_	_	_	_
+26	pi	_	ADV	_	_	_	_	_	_
+27	chè	_	ADJ	_	_	_	_	_	_
+28	a	_	DET	_	_	_	_	_	_
+29	te	_	AUX	_	_	_	_	_	_
+30	monte	_	VERB	_	_	_	_	_	_
+31	karant	_	DET	_	_	_	_	_	_
+32	milyon	_	NOUN	_	_	_	_	_	_
+
+# text = donk sa ou wè tout maj ki genyen paske te gen omwen senk sis antrepriz ki te patisipe
+# source = 093f1e68-c5bc-46ad-9d6d-2b5cf0b0460a__1184048__1189465.csv
+# sent_id = sent_12
+1	donk	_	ADV	_	_	_	_	_	_
+2	sa	_	PRON	_	_	_	_	_	_
+3	ou	_	PRON	_	_	_	_	_	_
+4	wè	_	VERB	_	_	_	_	_	_
+5	tout	_	DET	_	_	_	_	_	_
+6	maj	_	NOUN	_	_	_	_	_	_
+7	ki	_	PRON	_	_	_	_	_	_
+8	genyen	_	VERB	_	_	_	_	_	_
+9	paske	_	SCONJ	_	_	_	_	_	_
+10	te	_	AUX	_	_	_	_	_	_
+11	gen	_	VERB	_	_	_	_	_	_
+12	omwen	_	ADV	_	_	_	_	_	_
+13	senk	_	DET	_	_	_	_	_	_
+14	sis	_	NUM	_	_	_	_	_	_
+15	antrepriz	_	NOUN	_	_	_	_	_	_
+16	ki	_	PRON	_	_	_	_	_	_
+17	te	_	AUX	_	_	_	_	_	_
+18	patisipe	_	VERB	_	_	_	_	_	_
+
+# text = gen youn ki te a ven youn te a venteyen goun te venntwa vennkat epi swò karant
+# source = 093f1e68-c5bc-46ad-9d6d-2b5cf0b0460a__1190073__1194477.csv
+# sent_id = sent_13
+1	gen	_	VERB	_	_	_	_	_	_
+2	youn	_	PRON	_	_	_	_	_	_
+3	ki	_	PRON	_	_	_	_	_	_
+4	te	_	AUX	_	_	_	_	_	_
+5	a	_	ADP	_	_	_	_	_	_
+6	ven	_	NUM	_	_	_	_	_	_
+7	youn	_	PRON	_	_	_	_	_	_
+8	te	_	AUX	_	_	_	_	_	_
+9	a	_	ADP	_	_	_	_	_	_
+10	venteyen	_	NUM	_	_	_	_	_	_
+11	goun	_	DET	_	_	_	_	_	_
+12	te	_	AUX	_	_	_	_	_	_
+13	venntwa	_	NUM	_	_	_	_	_	_
+14	vennkat	_	NUM	_	_	_	_	_	_
+15	epi	_	CCONJ	_	_	_	_	_	_
+16	swò	_	ADV	_	_	_	_	_	_
+17	karant	_	NUM	_	_	_	_	_	_
+
+# text = m kwè men te gen youn a trant tou donk
+# source = 093f1e68-c5bc-46ad-9d6d-2b5cf0b0460a__1195304__1197650.csv
+# sent_id = sent_14
+1	m	_	PRON	_	_	_	_	_	_
+2	kwè	_	VERB	_	_	_	_	_	_
+3	men	_	CCONJ	_	_	_	_	_	_
+4	te	_	AUX	_	_	_	_	_	_
+5	gen	_	VERB	_	_	_	_	_	_
+6	youn	_	DET	_	_	_	_	_	_
+7	a	_	ADP	_	_	_	_	_	_
+8	trant	_	NUM	_	_	_	_	_	_
+9	tou	_	ADV	_	_	_	_	_	_
+10	donk	_	ADV	_	_	_	_	_	_
+
+# text = e l ap pale de kwa
+# source = 093f1e68-c5bc-46ad-9d6d-2b5cf0b0460a__1197987__1199050.csv
+# sent_id = sent_15
+1	e	_	CCONJ	_	_	_	_	_	_
+2	l	_	PRON	_	_	_	_	_	_
+3	ap	_	AUX	_	_	_	_	_	_
+4	pale	_	VERB	_	_	_	_	_	_
+5	de	_	ADP	_	_	_	_	_	_
+6	kwa	_	PRON	_	_	_	_	_	_
+
+# text = genyen nan palmantè yo ki pale de manm ki ta nan kabinè e minis lan ki gen konpayi
+# source = 093f1e68-c5bc-46ad-9d6d-2b5cf0b0460a__1199523__1206037.csv
+# sent_id = sent_16
+1	genyen	_	VERB	_	_	_	_	_	_
+2	nan	_	ADP	_	_	_	_	_	_
+3	palmantè	_	NOUN	_	_	_	_	_	_
+4	yo	_	DET	_	_	_	_	_	_
+5	ki	_	PRON	_	_	_	_	_	_
+6	pale	_	VERB	_	_	_	_	_	_
+7	de	_	ADP	_	_	_	_	_	_
+8	manm	_	NOUN	_	_	_	_	_	_
+9	ki	_	PRON	_	_	_	_	_	_
+10	ta	_	AUX	_	_	_	_	_	_
+11	nan	_	ADP	_	_	_	_	_	_
+12	kabinè	_	NOUN	_	_	_	_	_	_
+13	e	_	CCONJ	_	_	_	_	_	_
+14	minis	_	NOUN	_	_	_	_	_	_
+15	lan	_	DET	_	_	_	_	_	_
+16	ki	_	PRON	_	_	_	_	_	_
+17	gen	_	VERB	_	_	_	_	_	_
+18	konpayi	_	NOUN	_	_	_	_	_	_
+
+# text = ki ta benefisye de kontra a
+# source = 093f1e68-c5bc-46ad-9d6d-2b5cf0b0460a__1206340__1207690.csv
+# sent_id = sent_17
+1	ki	_	PRON	_	_	_	_	_	_
+2	ta	_	AUX	_	_	_	_	_	_
+3	benefisye	_	VERB	_	_	_	_	_	_
+4	de	_	ADP	_	_	_	_	_	_
+5	kontra	_	NOUN	_	_	_	_	_	_
+6	a	_	DET	_	_	_	_	_	_
+
+# text = non non nan kabinè m nan m pa gen okenn manm ki genyen
+# source = 093f1e68-c5bc-46ad-9d6d-2b5cf0b0460a__1209597__1213664.csv
+# sent_id = sent_18
+1	non	_	ADV	_	_	_	_	_	_
+2	non	_	ADV	_	_	_	_	_	_
+3	nan	_	ADP	_	_	_	_	_	_
+4	kabinè	_	NOUN	_	_	_	_	_	_
+5	m	_	PRON	_	_	_	_	_	_
+6	nan	_	ADP	_	_	_	_	_	_
+7	m	_	PRON	_	_	_	_	_	_
+8	pa	_	ADV	_	_	_	_	_	_
+9	gen	_	VERB	_	_	_	_	_	_
+10	okenn	_	DET	_	_	_	_	_	_
+11	manm	_	NOUN	_	_	_	_	_	_
+12	ki	_	PRON	_	_	_	_	_	_
+13	genyen	_	VERB	_	_	_	_	_	_
+
+# text = e m prive
+# source = 093f1e68-c5bc-46ad-9d6d-2b5cf0b0460a__1215183__1215841.csv
+# sent_id = sent_19
+1	e	_	CCONJ	_	_	_	_	_	_
+2	m	_	PRON	_	_	_	_	_	_
+3	prive	_	VERB	_	_	_	_	_	_
+
+# text = e m pa t ap tolere l tou
+# source = 093f1e68-c5bc-46ad-9d6d-2b5cf0b0460a__1216583__1218237.csv
+# sent_id = sent_20
+1	e	_	CCONJ	_	_	_	_	_	_
+2	m	_	PRON	_	_	_	_	_	_
+3	pa	_	ADV	_	_	_	_	_	_
+4	t	_	AUX	_	_	_	_	_	_
+5	ap	_	AUX	_	_	_	_	_	_
+6	tolere	_	VERB	_	_	_	_	_	_
+7	l	_	PRON	_	_	_	_	_	_
+8	tou	_	ADV	_	_	_	_	_	_
+
+# text = ke gen konfli denterè
+# source = 093f1e68-c5bc-46ad-9d6d-2b5cf0b0460a__1218811__1220161.csv
+# sent_id = sent_21
+1	ke	_	SCONJ	_	_	_	_	_	_
+2	gen	_	VERB	_	_	_	_	_	_
+3	konfli	_	NOUN	_	_	_	_	_	_
+4	denterè	_	NOUN	_	_	_	_	_	_
+
+# text = apati di moman
+# source = 093f1e68-c5bc-46ad-9d6d-2b5cf0b0460a__1220617__1221562.csv
+# sent_id = sent_22
+1	apati	_	VERB	_	_	_	_	_	_
+2	di	_	DET	_	_	_	_	_	_
+3	moman	_	NOUN	_	_	_	_	_	_
+
+# text = yon moun ap travay nan yon enstans siperyè
+# source = 093f1e68-c5bc-46ad-9d6d-2b5cf0b0460a__1221899__1224852.csv
+# sent_id = sent_23
+1	yon	_	DET	_	_	_	_	_	_
+2	moun	_	NOUN	_	_	_	_	_	_
+3	ap	_	AUX	_	_	_	_	_	_
+4	travay	_	VERB	_	_	_	_	_	_
+5	nan	_	ADP	_	_	_	_	_	_
+6	yon	_	DET	_	_	_	_	_	_
+7	enstans	_	NOUN	_	_	_	_	_	_
+8	siperyè	_	ADJ	_	_	_	_	_	_
+
+# text = legliz la jiska se pwen la
+# source = 12bc8edf-2ca1-452a-8814-feac338df8da__723395__725133.csv
+# sent_id = sent_24
+1	legliz	_	NOUN	_	_	_	_	_	_
+2	la	_	DET	_	_	_	_	_	_
+3	jiska	_	ADV	_	_	_	_	_	_
+4	se	_	AUX	_	_	_	_	_	_
+5	pwen	_	NOUN	_	_	_	_	_	_
+6	la	_	DET	_	_	_	_	_	_
+
+# text = m regrèt
+# source = 12bc8edf-2ca1-452a-8814-feac338df8da__725774__726432.csv
+# sent_id = sent_25
+1	m	_	PRON	_	_	_	_	_	_
+2	regrèt	_	VERB	_	_	_	_	_	_
+
+# text = ke tèt legliz la pa bay temwayaj
+# source = 12bc8edf-2ca1-452a-8814-feac338df8da__726837__729334.csv
+# sent_id = sent_26
+1	ke	_	SCONJ	_	_	_	_	_	_
+2	tèt	_	NOUN	_	_	_	_	_	_
+3	legliz	_	NOUN	_	_	_	_	_	_
+4	la	_	DET	_	_	_	_	_	_
+5	pa	_	ADV	_	_	_	_	_	_
+6	bay	_	VERB	_	_	_	_	_	_
+7	temwayaj	_	NOUN	_	_	_	_	_	_
+
+# text = de kretyen vanyan
+# source = 12bc8edf-2ca1-452a-8814-feac338df8da__729638__731039.csv
+# sent_id = sent_27
+1	de	_	ADP	_	_	_	_	_	_
+2	kretyen	_	NOUN	_	_	_	_	_	_
+3	vanyan	_	ADJ	_	_	_	_	_	_
+
+# text = menm jan anpil evèk dan le tan te konn bay
+# source = 12bc8edf-2ca1-452a-8814-feac338df8da__731292__734043.csv
+# sent_id = sent_28
+1	menm	_	ADV	_	_	_	_	_	_
+2	jan	_	NOUN	_	_	_	_	_	_
+3	anpil	_	DET	_	_	_	_	_	_
+4	evèk	_	NOUN	_	_	_	_	_	_
+5	dan	_	ADP	_	_	_	_	_	_
+6	le	_	DET	_	_	_	_	_	_
+7	tan	_	NOUN	_	_	_	_	_	_
+8	te	_	AUX	_	_	_	_	_	_
+9	konn	_	AUX	_	_	_	_	_	_
+10	bay	_	VERB	_	_	_	_	_	_
+
+# text = m regrèt
+# source = 12bc8edf-2ca1-452a-8814-feac338df8da__734566__735157.csv
+# sent_id = sent_29
+1	m	_	PRON	_	_	_	_	_	_
+2	regrèt	_	VERB	_	_	_	_	_	_
+
+# text = ke non sapostolik la
+# source = 12bc8edf-2ca1-452a-8814-feac338df8da__735629__736827.csv
+# sent_id = sent_30
+1	ke	_	SCONJ	_	_	_	_	_	_
+2	non	_	NOUN	_	_	_	_	_	_
+3	sapostolik	_	ADJ	_	_	_	_	_	_
+4	la	_	DET	_	_	_	_	_	_
+
+# text = rive redwi
+# source = 12bc8edf-2ca1-452a-8814-feac338df8da__737215__738734.csv
+# sent_id = sent_31
+1	rive	_	VERB	_	_	_	_	_	_
+2	redwi	_	VERB	_	_	_	_	_	_
+
+# text = monseyè nou yo tankou timoun nan men l
+# source = 12bc8edf-2ca1-452a-8814-feac338df8da__738953__741231.csv
+# sent_id = sent_32
+1	monseyè	_	NOUN	_	_	_	_	_	_
+2	nou	_	PRON	_	_	_	_	_	_
+3	yo	_	DET	_	_	_	_	_	_
+4	tankou	_	SCONJ	_	_	_	_	_	_
+5	timoun	_	NOUN	_	_	_	_	_	_
+6	nan	_	DET	_	_	_	_	_	_
+7	men	_	CCONJ	_	_	_	_	_	_
+8	l	_	PRON	_	_	_	_	_	_
+
+# text = nou menm yon pèp
+# source = 12bc8edf-2ca1-452a-8814-feac338df8da__741721__742447.csv
+# sent_id = sent_33
+1	nou	_	PRON	_	_	_	_	_	_
+2	menm	_	ADV	_	_	_	_	_	_
+3	yon	_	DET	_	_	_	_	_	_
+4	pèp	_	NOUN	_	_	_	_	_	_
+
+# text = ki gen ewo
+# source = 12bc8edf-2ca1-452a-8814-feac338df8da__742784__743662.csv
+# sent_id = sent_34
+1	ki	_	PRON	_	_	_	_	_	_
+2	gen	_	VERB	_	_	_	_	_	_
+3	ewo	_	NOUN	_	_	_	_	_	_
+
+# text = ewo ki genyen
+# source = 12bc8edf-2ca1-452a-8814-feac338df8da__744607__745383.csv
+# sent_id = sent_35
+1	ewo	_	NOUN	_	_	_	_	_	_
+2	ki	_	PRON	_	_	_	_	_	_
+3	genyen	_	VERB	_	_	_	_	_	_
+
+# text = de pèsonalite vètikal dwat
+# source = 12bc8edf-2ca1-452a-8814-feac338df8da__746125__747846.csv
+# sent_id = sent_36
+1	de	_	ADP	_	_	_	_	_	_
+2	pèsonalite	_	NOUN	_	_	_	_	_	_
+3	vètikal	_	ADJ	_	_	_	_	_	_
+4	dwat	_	ADJ	_	_	_	_	_	_
+
+# text = ki pa t kite blan
+# source = 12bc8edf-2ca1-452a-8814-feac338df8da__748825__749854.csv
+# sent_id = sent_37
+1	ki	_	PRON	_	_	_	_	_	_
+2	pa	_	ADV	_	_	_	_	_	_
+3	t	_	AUX	_	_	_	_	_	_
+4	kite	_	VERB	_	_	_	_	_	_
+5	blan	_	NOUN	_	_	_	_	_	_
+
+# text = trennen yo atè
+# source = 12bc8edf-2ca1-452a-8814-feac338df8da__750378__751239.csv
+# sent_id = sent_38
+1	trennen	_	VERB	_	_	_	_	_	_
+2	yo	_	PRON	_	_	_	_	_	_
+3	atè	_	NOUN	_	_	_	_	_	_
+
+# text = e ke jodi a an mil nèf san katrevennèf
+# source = 12bc8edf-2ca1-452a-8814-feac338df8da__751728__753264.csv
+# sent_id = sent_39
+1	e	_	CCONJ	_	_	_	_	_	_
+2	ke	_	SCONJ	_	_	_	_	_	_
+3	jodi	_	NOUN	_	_	_	_	_	_
+4	a	_	DET	_	_	_	_	_	_
+5	an	_	ADP	_	_	_	_	_	_
+6	mil	_	NUM	_	_	_	_	_	_
+7	nèf	_	NUM	_	_	_	_	_	_
+8	san	_	NUM	_	_	_	_	_	_
+9	katrevennèf	_	NUM	_	_	_	_	_	_
+
+# text = ou santi se blan
+# source = 12bc8edf-2ca1-452a-8814-feac338df8da__753449__754276.csv
+# sent_id = sent_40
+1	ou	_	PRON	_	_	_	_	_	_
+2	santi	_	VERB	_	_	_	_	_	_
+3	se	_	AUX	_	_	_	_	_	_
+4	blan	_	NOUN	_	_	_	_	_	_
+
+# text = k ap trennen w atè
+# source = 12bc8edf-2ca1-452a-8814-feac338df8da__754698__755778.csv
+# sent_id = sent_41
+1	k	_	PRON	_	_	_	_	_	_
+2	ap	_	AUX	_	_	_	_	_	_
+3	trennen	_	VERB	_	_	_	_	_	_
+4	w	_	PRON	_	_	_	_	_	_
+5	atè	_	NOUN	_	_	_	_	_	_
+
+# text = k ap mache sou ou
+# source = 12bc8edf-2ca1-452a-8814-feac338df8da__755963__757279.csv
+# sent_id = sent_42
+1	k	_	PRON	_	_	_	_	_	_
+2	ap	_	AUX	_	_	_	_	_	_
+3	mache	_	VERB	_	_	_	_	_	_
+4	sou	_	ADP	_	_	_	_	_	_
+5	ou	_	PRON	_	_	_	_	_	_
+
+# text = e se a kòb
+# source = 12bc8edf-2ca1-452a-8814-feac338df8da__757516__758478.csv
+# sent_id = sent_43
+1	e	_	CCONJ	_	_	_	_	_	_
+2	se	_	AUX	_	_	_	_	_	_
+3	a	_	DET	_	_	_	_	_	_
+4	kòb	_	NOUN	_	_	_	_	_	_
+
+# text = mennen l anpil
+# source = 12bc8edf-2ca1-452a-8814-feac338df8da__759727__760875.csv
+# sent_id = sent_44
+1	mennen	_	VERB	_	_	_	_	_	_
+2	l	_	PRON	_	_	_	_	_	_
+3	anpil	_	ADV	_	_	_	_	_	_
+
+# text = nan nou
+# source = 12bc8edf-2ca1-452a-8814-feac338df8da__761228__761633.csv
+# sent_id = sent_45
+1	nan	_	ADP	_	_	_	_	_	_
+2	nou	_	PRON	_	_	_	_	_	_
+
+# text = se avèk pouvwa
+# source = 12bc8edf-2ca1-452a-8814-feac338df8da__762055__763793.csv
+# sent_id = sent_46
+1	se	_	AUX	_	_	_	_	_	_
+2	avèk	_	ADP	_	_	_	_	_	_
+3	pouvwa	_	NOUN	_	_	_	_	_	_
+
+# text = ke nou ba li
+# source = 12bc8edf-2ca1-452a-8814-feac338df8da__765076__766122.csv
+# sent_id = sent_47
+1	ke	_	SCONJ	_	_	_	_	_	_
+2	nou	_	PRON	_	_	_	_	_	_
+3	ba	_	VERB	_	_	_	_	_	_
+4	li	_	PRON	_	_	_	_	_	_
+
+# text = ke l mennen anpil nan nou sa se regrè sa yo sitou ke m genyen paske yo gen konsekans grav
+# source = 12bc8edf-2ca1-452a-8814-feac338df8da__766510__772720.csv
+# sent_id = sent_48
+1	ke	_	SCONJ	_	_	_	_	_	_
+2	l	_	PRON	_	_	_	_	_	_
+3	mennen	_	VERB	_	_	_	_	_	_
+4	anpil	_	ADV	_	_	_	_	_	_
+5	nan	_	ADP	_	_	_	_	_	_
+6	nou	_	PRON	_	_	_	_	_	_
+7	sa	_	PRON	_	_	_	_	_	_
+8	se	_	AUX	_	_	_	_	_	_
+9	regrè	_	NOUN	_	_	_	_	_	_
+10	sa	_	DET	_	_	_	_	_	_
+11	yo	_	DET	_	_	_	_	_	_
+12	sitou	_	ADV	_	_	_	_	_	_
+13	ke	_	SCONJ	_	_	_	_	_	_
+14	m	_	PRON	_	_	_	_	_	_
+15	genyen	_	VERB	_	_	_	_	_	_
+16	paske	_	SCONJ	_	_	_	_	_	_
+17	yo	_	PRON	_	_	_	_	_	_
+18	gen	_	VERB	_	_	_	_	_	_
+19	konsekans	_	NOUN	_	_	_	_	_	_
+20	grav	_	ADJ	_	_	_	_	_	_
+
+# text = y gen konsekans grav piske gade sa k ap pase nan peyi a
+# source = 12bc8edf-2ca1-452a-8814-feac338df8da__773227__775606.csv
+# sent_id = sent_49
+1	y	_	PRON	_	_	_	_	_	_
+2	gen	_	VERB	_	_	_	_	_	_
+3	konsekans	_	NOUN	_	_	_	_	_	_
+4	grav	_	ADJ	_	_	_	_	_	_
+5	piske	_	SCONJ	_	_	_	_	_	_
+6	gade	_	NOUN	_	_	_	_	_	_
+7	sa	_	PRON	_	_	_	_	_	_
+8	k	_	PRON	_	_	_	_	_	_
+9	ap	_	AUX	_	_	_	_	_	_
+10	pase	_	AUX	_	_	_	_	_	_
+11	nan	_	ADP	_	_	_	_	_	_
+12	peyi	_	NOUN	_	_	_	_	_	_
+13	a	_	DET	_	_	_	_	_	_
+
+# text = pouvwa legliz katolik gen nan peyi a si l te byen itilize l
+# source = 12bc8edf-2ca1-452a-8814-feac338df8da__776197__779572.csv
+# sent_id = sent_50
+1	pouvwa	_	NOUN	_	_	_	_	_	_
+2	legliz	_	NOUN	_	_	_	_	_	_
+3	katolik	_	ADJ	_	_	_	_	_	_
+4	gen	_	VERB	_	_	_	_	_	_
+5	nan	_	ADP	_	_	_	_	_	_
+6	peyi	_	NOUN	_	_	_	_	_	_
+7	a	_	DET	_	_	_	_	_	_
+8	si	_	SCONJ	_	_	_	_	_	_
+9	l	_	PRON	_	_	_	_	_	_
+10	te	_	AUX	_	_	_	_	_	_
+11	byen	_	ADV	_	_	_	_	_	_
+12	itilize	_	VERB	_	_	_	_	_	_
+13	l	_	PRON	_	_	_	_	_	_
+
+# text = byenke mwen en peu an kontradiksyon paske legliz katolik kòm tèl pa itilize pouvwa l yo byen an jeneral piske se itilize l itilize pouvwa sa a pou l kore on minorite kòm sa te konn fèt dan le tan menm lè l rive jiska beni zam ki pou al kraze brize men m regrèt k pa gen de zevèk de la tay de monseyè de kamaras
+# source = 12bc8edf-2ca1-452a-8814-feac338df8da__780145__798016.csv
+# sent_id = sent_51
+1	byenke	_	SCONJ	_	_	_	_	_	_
+2	mwen	_	PRON	_	_	_	_	_	_
+3	en	_	ADP	_	_	_	_	_	_
+4	peu	_	ADV	_	_	_	_	_	_
+5	an	_	ADP	_	_	_	_	_	_
+6	kontradiksyon	_	NOUN	_	_	_	_	_	_
+7	paske	_	SCONJ	_	_	_	_	_	_
+8	legliz	_	NOUN	_	_	_	_	_	_
+9	katolik	_	ADJ	_	_	_	_	_	_
+10	kòm	_	ADP	_	_	_	_	_	_
+11	tèl	_	ADJ	_	_	_	_	_	_
+12	pa	_	ADV	_	_	_	_	_	_
+13	itilize	_	VERB	_	_	_	_	_	_
+14	pouvwa	_	NOUN	_	_	_	_	_	_
+15	l	_	PRON	_	_	_	_	_	_
+16	yo	_	PRON	_	_	_	_	_	_
+17	byen	_	ADV	_	_	_	_	_	_
+18	an	_	ADP	_	_	_	_	_	_
+19	jeneral	_	NOUN	_	_	_	_	_	_
+20	piske	_	SCONJ	_	_	_	_	_	_
+21	se	_	AUX	_	_	_	_	_	_
+22	itilize	_	VERB	_	_	_	_	_	_
+23	l	_	PRON	_	_	_	_	_	_
+24	itilize	_	VERB	_	_	_	_	_	_
+25	pouvwa	_	NOUN	_	_	_	_	_	_
+26	sa	_	DET	_	_	_	_	_	_
+27	a	_	DET	_	_	_	_	_	_
+28	pou	_	SCONJ	_	_	_	_	_	_
+29	l	_	PRON	_	_	_	_	_	_
+30	kore	_	VERB	_	_	_	_	_	_
+31	on	_	DET	_	_	_	_	_	_
+32	minorite	_	NOUN	_	_	_	_	_	_
+33	kòm	_	SCONJ	_	_	_	_	_	_
+34	sa	_	PRON	_	_	_	_	_	_
+35	te	_	AUX	_	_	_	_	_	_
+36	konn	_	AUX	_	_	_	_	_	_
+37	fèt	_	VERB	_	_	_	_	_	_
+38	dan	_	ADP	_	_	_	_	_	_
+39	le	_	DET	_	_	_	_	_	_
+40	tan	_	NOUN	_	_	_	_	_	_
+41	menm	_	ADV	_	_	_	_	_	_
+42	lè	_	SCONJ	_	_	_	_	_	_
+43	l	_	PRON	_	_	_	_	_	_
+44	rive	_	VERB	_	_	_	_	_	_
+45	jiska	_	ADP	_	_	_	_	_	_
+46	beni	_	VERB	_	_	_	_	_	_
+47	zam	_	NOUN	_	_	_	_	_	_
+48	ki	_	PRON	_	_	_	_	_	_
+49	pou	_	SCONJ	_	_	_	_	_	_
+50	al	_	VERB	_	_	_	_	_	_
+51	kraze	_	VERB	_	_	_	_	_	_
+52	brize	_	NOUN	_	_	_	_	_	_
+53	men	_	CCONJ	_	_	_	_	_	_
+54	m	_	PRON	_	_	_	_	_	_
+55	regrèt	_	VERB	_	_	_	_	_	_
+56	k	_	PRON	_	_	_	_	_	_
+57	pa	_	ADV	_	_	_	_	_	_
+58	gen	_	VERB	_	_	_	_	_	_
+59	de	_	ADP	_	_	_	_	_	_
+60	zevèk	_	NOUN	_	_	_	_	_	_
+61	de	_	ADP	_	_	_	_	_	_
+62	la	_	DET	_	_	_	_	_	_
+63	tay	_	NOUN	_	_	_	_	_	_
+64	de	_	ADP	_	_	_	_	_	_
+65	monseyè	_	NOUN	_	_	_	_	_	_
+66	de	_	ADP	_	_	_	_	_	_
+67	kamaras	_	PROPN	_	_	_	_	_	_
+
+# text = pa gen dèzevèk ki ta osi imen ke monsenyè womelis
+# source = 12bc8edf-2ca1-452a-8814-feac338df8da__798674__802758.csv
+# sent_id = sent_52
+1	pa	_	ADV	_	_	_	_	_	_
+2	gen	_	VERB	_	_	_	_	_	_
+3	dèzevèk	_	NOUN	_	_	_	_	_	_
+4	ki	_	PRON	_	_	_	_	_	_
+5	ta	_	AUX	_	_	_	_	_	_
+6	osi	_	ADV	_	_	_	_	_	_
+7	imen	_	ADJ	_	_	_	_	_	_
+8	ke	_	SCONJ	_	_	_	_	_	_
+9	monsenyè	_	NOUN	_	_	_	_	_	_
+10	womelis	_	PROPN	_	_	_	_	_	_
+
+# text = menm si yo pa renmen m distenge l de lòt yo pou sa pa sanble w ap divize l de lòt yo pou mete l an difikilte men mwen menm se konsa m ye m nan benyen toutouni pa gen kache lonbrik ann di koze a jan l ye a alò m regrèt enfiniman
+# source = 12bc8edf-2ca1-452a-8814-feac338df8da__803686__815768.csv
+# sent_id = sent_53
+1	menm	_	ADV	_	_	_	_	_	_
+2	si	_	SCONJ	_	_	_	_	_	_
+3	yo	_	PRON	_	_	_	_	_	_
+4	pa	_	ADV	_	_	_	_	_	_
+5	renmen	_	VERB	_	_	_	_	_	_
+6	m	_	PRON	_	_	_	_	_	_
+7	distenge	_	VERB	_	_	_	_	_	_
+8	l	_	PRON	_	_	_	_	_	_
+9	de	_	ADP	_	_	_	_	_	_
+10	lòt	_	PRON	_	_	_	_	_	_
+11	yo	_	DET	_	_	_	_	_	_
+12	pou	_	SCONJ	_	_	_	_	_	_
+13	sa	_	PRON	_	_	_	_	_	_
+14	pa	_	ADV	_	_	_	_	_	_
+15	sanble	_	VERB	_	_	_	_	_	_
+16	w	_	PRON	_	_	_	_	_	_
+17	ap	_	AUX	_	_	_	_	_	_
+18	divize	_	VERB	_	_	_	_	_	_
+19	l	_	PRON	_	_	_	_	_	_
+20	de	_	ADP	_	_	_	_	_	_
+21	lòt	_	PRON	_	_	_	_	_	_
+22	yo	_	DET	_	_	_	_	_	_
+23	pou	_	SCONJ	_	_	_	_	_	_
+24	mete	_	VERB	_	_	_	_	_	_
+25	l	_	PRON	_	_	_	_	_	_
+26	an	_	ADP	_	_	_	_	_	_
+27	difikilte	_	NOUN	_	_	_	_	_	_
+28	men	_	CCONJ	_	_	_	_	_	_
+29	mwen	_	PRON	_	_	_	_	_	_
+30	menm	_	ADV	_	_	_	_	_	_
+31	se	_	AUX	_	_	_	_	_	_
+32	konsa	_	ADV	_	_	_	_	_	_
+33	m	_	PRON	_	_	_	_	_	_
+34	ye	_	VERB	_	_	_	_	_	_
+35	m	_	PRON	_	_	_	_	_	_
+36	nan	_	ADP	_	_	_	_	_	_
+37	benyen	_	VERB	_	_	_	_	_	_
+38	toutouni	_	ADJ	_	_	_	_	_	_
+39	pa	_	ADV	_	_	_	_	_	_
+40	gen	_	VERB	_	_	_	_	_	_
+41	kache	_	VERB	_	_	_	_	_	_
+42	lonbrik	_	NOUN	_	_	_	_	_	_
+43	ann	_	AUX	_	_	_	_	_	_
+44	di	_	VERB	_	_	_	_	_	_
+45	koze	_	NOUN	_	_	_	_	_	_
+46	a	_	DET	_	_	_	_	_	_
+47	jan	_	SCONJ	_	_	_	_	_	_
+48	l	_	PRON	_	_	_	_	_	_
+49	ye	_	VERB	_	_	_	_	_	_
+50	a	_	DET	_	_	_	_	_	_
+51	alò	_	ADV	_	_	_	_	_	_
+52	m	_	PRON	_	_	_	_	_	_
+53	regrèt	_	VERB	_	_	_	_	_	_
+54	enfiniman	_	ADV	_	_	_	_	_	_
+
+# text = ke peyi nou an
+# source = 12bc8edf-2ca1-452a-8814-feac338df8da__816393__817355.csv
+# sent_id = sent_54
+1	ke	_	SCONJ	_	_	_	_	_	_
+2	peyi	_	NOUN	_	_	_	_	_	_
+3	nou	_	PRON	_	_	_	_	_	_
+4	an	_	DET	_	_	_	_	_	_
+
+# text = ki gen yon tradisyon de fyète
+# source = 12bc8edf-2ca1-452a-8814-feac338df8da__817675__819396.csv
+# sent_id = sent_55
+1	ki	_	PRON	_	_	_	_	_	_
+2	gen	_	VERB	_	_	_	_	_	_
+3	yon	_	DET	_	_	_	_	_	_
+4	tradisyon	_	NOUN	_	_	_	_	_	_
+5	de	_	ADP	_	_	_	_	_	_
+6	fyète	_	NOUN	_	_	_	_	_	_
+
+# text = pa rive montre sa anndan episkopa a
+# source = 12bc8edf-2ca1-452a-8814-feac338df8da__820004__822923.csv
+# sent_id = sent_56
+1	pa	_	ADV	_	_	_	_	_	_
+2	rive	_	VERB	_	_	_	_	_	_
+3	montre	_	VERB	_	_	_	_	_	_
+4	sa	_	PRON	_	_	_	_	_	_
+5	anndan	_	ADP	_	_	_	_	_	_
+6	episkopa	_	NOUN	_	_	_	_	_	_
+7	a	_	DET	_	_	_	_	_	_
+
+# text = nou pral fè syans nou pral fè istwa
+# source = 13caa9b1-480e-4003-80d9-c777c82c848e__134626__136702.csv
+# sent_id = sent_57
+1	nou	_	PRON	_	_	_	_	_	_
+2	pral	_	AUX	_	_	_	_	_	_
+3	fè	_	VERB	_	_	_	_	_	_
+4	syans	_	NOUN	_	_	_	_	_	_
+5	nou	_	PRON	_	_	_	_	_	_
+6	pral	_	AUX	_	_	_	_	_	_
+7	fè	_	VERB	_	_	_	_	_	_
+8	istwa	_	NOUN	_	_	_	_	_	_
+
+# text = lè w gade ke drapo nwa e wouj la
+# source = 13caa9b1-480e-4003-80d9-c777c82c848e__137309__140110.csv
+# sent_id = sent_58
+1	lè	_	SCONJ	_	_	_	_	_	_
+2	w	_	PRON	_	_	_	_	_	_
+3	gade	_	VERB	_	_	_	_	_	_
+4	ke	_	SCONJ	_	_	_	_	_	_
+5	drapo	_	NOUN	_	_	_	_	_	_
+6	nwa	_	ADJ	_	_	_	_	_	_
+7	e	_	CCONJ	_	_	_	_	_	_
+8	wouj	_	ADJ	_	_	_	_	_	_
+9	la	_	DET	_	_	_	_	_	_
+
+# text = se li
+# source = 13caa9b1-480e-4003-80d9-c777c82c848e__140920__141646.csv
+# sent_id = sent_59
+1	se	_	AUX	_	_	_	_	_	_
+2	li	_	PRON	_	_	_	_	_	_
+
+# text = ke ki te bay viktwa
+# source = 13caa9b1-480e-4003-80d9-c777c82c848e__142321__144312.csv
+# sent_id = sent_60
+1	ke	_	SCONJ	_	_	_	_	_	_
+2	ki	_	PRON	_	_	_	_	_	_
+3	te	_	AUX	_	_	_	_	_	_
+4	bay	_	VERB	_	_	_	_	_	_
+5	viktwa	_	NOUN	_	_	_	_	_	_
+
+# text = dizuit novanm mil ui san twa
+# source = 13caa9b1-480e-4003-80d9-c777c82c848e__144565__146303.csv
+# sent_id = sent_61
+1	dizuit	_	NUM	_	_	_	_	_	_
+2	novanm	_	NOUN	_	_	_	_	_	_
+3	mil	_	NUM	_	_	_	_	_	_
+4	ui	_	NUM	_	_	_	_	_	_
+5	san	_	NUM	_	_	_	_	_	_
+6	twa	_	NUM	_	_	_	_	_	_
+
+# text = se drapo de linite
+# source = 13caa9b1-480e-4003-80d9-c777c82c848e__146692__148363.csv
+# sent_id = sent_62
+1	se	_	AUX	_	_	_	_	_	_
+2	drapo	_	NOUN	_	_	_	_	_	_
+3	de	_	ADP	_	_	_	_	_	_
+4	linite	_	NOUN	_	_	_	_	_	_
+
+# text = se drapo
+# source = 13caa9b1-480e-4003-80d9-c777c82c848e__148818__149898.csv
+# sent_id = sent_63
+1	se	_	AUX	_	_	_	_	_	_
+2	drapo	_	NOUN	_	_	_	_	_	_
+
+# text = ki te mache arive a lendepandans la
+# source = 13caa9b1-480e-4003-80d9-c777c82c848e__151484__154049.csv
+# sent_id = sent_64
+1	ki	_	PRON	_	_	_	_	_	_
+2	te	_	AUX	_	_	_	_	_	_
+3	mache	_	VERB	_	_	_	_	_	_
+4	arive	_	NOUN	_	_	_	_	_	_
+5	a	_	ADP	_	_	_	_	_	_
+6	lendepandans	_	NOUN	_	_	_	_	_	_
+7	la	_	DET	_	_	_	_	_	_
+
+# text = e ke an mil uisan sèt
+# source = 13caa9b1-480e-4003-80d9-c777c82c848e__154792__157357.csv
+# sent_id = sent_65
+1	e	_	CCONJ	_	_	_	_	_	_
+2	ke	_	SCONJ	_	_	_	_	_	_
+3	an	_	ADP	_	_	_	_	_	_
+4	mil	_	NUM	_	_	_	_	_	_
+5	uisan	_	NUM	_	_	_	_	_	_
+6	sèt	_	NUM	_	_	_	_	_	_
+
+# text = aprè lanmò desalin
+# source = 13caa9b1-480e-4003-80d9-c777c82c848e__157542__159196.csv
+# sent_id = sent_66
+1	aprè	_	ADP	_	_	_	_	_	_
+2	lanmò	_	NOUN	_	_	_	_	_	_
+3	desalin	_	PROPN	_	_	_	_	_	_
+
+# text = lè w gade kantite lekòl ki fèt
+# source = 13caa9b1-480e-4003-80d9-c777c82c848e__69910__72323.csv
+# sent_id = sent_67
+1	lè	_	SCONJ	_	_	_	_	_	_
+2	w	_	PRON	_	_	_	_	_	_
+3	gade	_	VERB	_	_	_	_	_	_
+4	kantite	_	NOUN	_	_	_	_	_	_
+5	lekòl	_	NOUN	_	_	_	_	_	_
+6	ki	_	PRON	_	_	_	_	_	_
+7	fèt	_	VERB	_	_	_	_	_	_
+
+# text = nan ventuit tan revolisyon divalyeris la
+# source = 13caa9b1-480e-4003-80d9-c777c82c848e__72931__75732.csv
+# sent_id = sent_68
+1	nan	_	ADP	_	_	_	_	_	_
+2	ventuit	_	NUM	_	_	_	_	_	_
+3	tan	_	NOUN	_	_	_	_	_	_
+4	revolisyon	_	NOUN	_	_	_	_	_	_
+5	divalyeris	_	ADJ	_	_	_	_	_	_
+6	la	_	DET	_	_	_	_	_	_
+
+# text = ebyen nonb lekòl ki kreye pandan ventuitan sa ebyen li kat fwa senk fwa siperyè a lekòl ki fèt nan peyi d ayiti de mil ui san kat a mil nèf san senkannsèt alò yon pouvwa ki mete enstriksyon nan menon pèp k ap fè edikasyon yon pèp k ap mete limyè nan li menm yon pouvwa k ap fè demokratizasyon ou kapab di tou yon pouvwa ki ame yon pèp lè w gade kantite militè nan peyi a di pli wo grade jiska pi piti sòlda tout se reprezantan peyi a lè w gade kantite milisyen ki avèk lame k ap asire defans teritwa nasyonal la ebyen yon pouvwa ki ame yon pèp yon pouvwa k ap fè edikasyon on pèp yon pouvwa ki poze tout pwoblèm ekonomik e sosyal pèp la ebyen pouvwa sa se li k ap travay pou pèp la se p ap pouvwa sa k ap echanje nou p ap retounen avan senkannsèt nou p ap retounen nan sitiyasyon avan karannsis
+# source = 13caa9b1-480e-4003-80d9-c777c82c848e__76255__134187.csv
+# sent_id = sent_69
+1	ebyen	_	CCONJ	_	_	_	_	_	_
+2	nonb	_	NOUN	_	_	_	_	_	_
+3	lekòl	_	NOUN	_	_	_	_	_	_
+4	ki	_	PRON	_	_	_	_	_	_
+5	kreye	_	VERB	_	_	_	_	_	_
+6	pandan	_	SCONJ	_	_	_	_	_	_
+7	ventuitan	_	NUM	_	_	_	_	_	_
+8	tan	_	NOUN	_	_	_	_	_	_
+9	sa	_	DET	_	_	_	_	_	_
+10	ebyen	_	CCONJ	_	_	_	_	_	_
+11	li	_	PRON	_	_	_	_	_	_
+12	kat	_	NUM	_	_	_	_	_	_
+13	fwa	_	NOUN	_	_	_	_	_	_
+14	senk	_	NUM	_	_	_	_	_	_
+15	fwa	_	NOUN	_	_	_	_	_	_
+16	siperyè	_	ADJ	_	_	_	_	_	_
+17	a	_	DET	_	_	_	_	_	_
+18	lekòl	_	NOUN	_	_	_	_	_	_
+19	ki	_	PRON	_	_	_	_	_	_
+20	fèt	_	VERB	_	_	_	_	_	_
+21	nan	_	ADP	_	_	_	_	_	_
+22	peyi	_	NOUN	_	_	_	_	_	_
+23	d	_	ADP	_	_	_	_	_	_
+24	ayiti	_	PROPN	_	_	_	_	_	_
+25	de	_	ADP	_	_	_	_	_	_
+26	mil	_	NUM	_	_	_	_	_	_
+27	ui	_	NUM	_	_	_	_	_	_
+28	san	_	NUM	_	_	_	_	_	_
+29	kat	_	NUM	_	_	_	_	_	_
+30	a	_	ADP	_	_	_	_	_	_
+31	mil	_	NUM	_	_	_	_	_	_
+32	nèf	_	NUM	_	_	_	_	_	_
+33	san	_	NUM	_	_	_	_	_	_
+34	senkannsèt	_	NUM	_	_	_	_	_	_
+35	alò	_	ADV	_	_	_	_	_	_
+36	yon	_	DET	_	_	_	_	_	_
+37	pouvwa	_	NOUN	_	_	_	_	_	_
+38	ki	_	PRON	_	_	_	_	_	_
+39	mete	_	VERB	_	_	_	_	_	_
+40	enstriksyon	_	NOUN	_	_	_	_	_	_
+41	nan	_	ADP	_	_	_	_	_	_
+42	menon	_	NOUN	_	_	_	_	_	_
+43	pèp	_	NOUN	_	_	_	_	_	_
+44	k	_	PRON	_	_	_	_	_	_
+45	ap	_	AUX	_	_	_	_	_	_
+46	fè	_	VERB	_	_	_	_	_	_
+47	edikasyon	_	NOUN	_	_	_	_	_	_
+48	yon	_	DET	_	_	_	_	_	_
+49	pèp	_	NOUN	_	_	_	_	_	_
+50	k	_	PRON	_	_	_	_	_	_
+51	ap	_	AUX	_	_	_	_	_	_
+52	mete	_	VERB	_	_	_	_	_	_
+53	limyè	_	NOUN	_	_	_	_	_	_
+54	nan	_	ADP	_	_	_	_	_	_
+55	li	_	PRON	_	_	_	_	_	_
+56	menm	_	ADV	_	_	_	_	_	_
+57	yon	_	DET	_	_	_	_	_	_
+58	pouvwa	_	NOUN	_	_	_	_	_	_
+59	k	_	PRON	_	_	_	_	_	_
+60	ap	_	AUX	_	_	_	_	_	_
+61	fè	_	VERB	_	_	_	_	_	_
+62	demokratizasyon	_	NOUN	_	_	_	_	_	_
+63	ou	_	PRON	_	_	_	_	_	_
+64	kapab	_	AUX	_	_	_	_	_	_
+65	di	_	VERB	_	_	_	_	_	_
+66	tou	_	ADV	_	_	_	_	_	_
+67	yon	_	DET	_	_	_	_	_	_
+68	pouvwa	_	NOUN	_	_	_	_	_	_
+69	ki	_	PRON	_	_	_	_	_	_
+70	ame	_	VERB	_	_	_	_	_	_
+71	yon	_	DET	_	_	_	_	_	_
+72	pèp	_	NOUN	_	_	_	_	_	_
+73	lè	_	SCONJ	_	_	_	_	_	_
+74	w	_	PRON	_	_	_	_	_	_
+75	gade	_	VERB	_	_	_	_	_	_
+76	kantite	_	NOUN	_	_	_	_	_	_
+77	militè	_	NOUN	_	_	_	_	_	_
+78	nan	_	ADP	_	_	_	_	_	_
+79	peyi	_	NOUN	_	_	_	_	_	_
+80	a	_	DET	_	_	_	_	_	_
+81	di	_	ADP	_	_	_	_	_	_
+82	pli	_	ADV	_	_	_	_	_	_
+83	wo	_	ADJ	_	_	_	_	_	_
+84	grade	_	NOUN	_	_	_	_	_	_
+85	jiska	_	ADP	_	_	_	_	_	_
+86	pi	_	ADV	_	_	_	_	_	_
+87	piti	_	ADJ	_	_	_	_	_	_
+88	sòlda	_	NOUN	_	_	_	_	_	_
+89	tout	_	PRON	_	_	_	_	_	_
+90	se	_	AUX	_	_	_	_	_	_
+91	reprezantan	_	VERB	_	_	_	_	_	_
+92	peyi	_	NOUN	_	_	_	_	_	_
+93	a	_	DET	_	_	_	_	_	_
+94	lè	_	SCONJ	_	_	_	_	_	_
+95	w	_	PRON	_	_	_	_	_	_
+96	gade	_	VERB	_	_	_	_	_	_
+97	kantite	_	NOUN	_	_	_	_	_	_
+98	milisyen	_	NOUN	_	_	_	_	_	_
+99	ki	_	PRON	_	_	_	_	_	_
+100	avèk	_	ADP	_	_	_	_	_	_
+101	lame	_	NOUN	_	_	_	_	_	_
+102	k	_	PRON	_	_	_	_	_	_
+103	ap	_	AUX	_	_	_	_	_	_
+104	asire	_	VERB	_	_	_	_	_	_
+105	defans	_	NOUN	_	_	_	_	_	_
+106	teritwa	_	NOUN	_	_	_	_	_	_
+107	nasyonal	_	ADJ	_	_	_	_	_	_
+108	la	_	DET	_	_	_	_	_	_
+109	ebyen	_	CCONJ	_	_	_	_	_	_
+110	yon	_	DET	_	_	_	_	_	_
+111	pouvwa	_	NOUN	_	_	_	_	_	_
+112	ki	_	PRON	_	_	_	_	_	_
+113	ame	_	VERB	_	_	_	_	_	_
+114	yon	_	DET	_	_	_	_	_	_
+115	pèp	_	NOUN	_	_	_	_	_	_
+116	yon	_	DET	_	_	_	_	_	_
+117	pouvwa	_	NOUN	_	_	_	_	_	_
+118	k	_	PRON	_	_	_	_	_	_
+119	ap	_	AUX	_	_	_	_	_	_
+120	fè	_	VERB	_	_	_	_	_	_
+121	edikasyon	_	NOUN	_	_	_	_	_	_
+122	on	_	DET	_	_	_	_	_	_
+123	pèp	_	NOUN	_	_	_	_	_	_
+124	yon	_	DET	_	_	_	_	_	_
+125	pouvwa	_	NOUN	_	_	_	_	_	_
+126	ki	_	PRON	_	_	_	_	_	_
+127	poze	_	VERB	_	_	_	_	_	_
+128	tout	_	DET	_	_	_	_	_	_
+129	pwoblèm	_	NOUN	_	_	_	_	_	_
+130	ekonomik	_	ADJ	_	_	_	_	_	_
+131	e	_	CCONJ	_	_	_	_	_	_
+132	sosyal	_	ADJ	_	_	_	_	_	_
+133	pèp	_	NOUN	_	_	_	_	_	_
+134	la	_	DET	_	_	_	_	_	_
+135	ebyen	_	CCONJ	_	_	_	_	_	_
+136	pouvwa	_	NOUN	_	_	_	_	_	_
+137	sa	_	DET	_	_	_	_	_	_
+138	se	_	AUX	_	_	_	_	_	_
+139	li	_	PRON	_	_	_	_	_	_
+140	k	_	PRON	_	_	_	_	_	_
+141	ap	_	AUX	_	_	_	_	_	_
+142	travay	_	VERB	_	_	_	_	_	_
+143	pou	_	SCONJ	_	_	_	_	_	_
+144	pèp	_	NOUN	_	_	_	_	_	_
+145	la	_	DET	_	_	_	_	_	_
+146	se	_	AUX	_	_	_	_	_	_
+147	p	_	ADV	_	_	_	_	_	_
+148	ap	_	AUX	_	_	_	_	_	_
+149	pouvwa	_	NOUN	_	_	_	_	_	_
+150	sa	_	DET	_	_	_	_	_	_
+151	k	_	PRON	_	_	_	_	_	_
+152	ap	_	AUX	_	_	_	_	_	_
+153	echanje	_	VERB	_	_	_	_	_	_
+154	nou	_	PRON	_	_	_	_	_	_
+155	p	_	ADV	_	_	_	_	_	_
+156	ap	_	AUX	_	_	_	_	_	_
+157	retounen	_	VERB	_	_	_	_	_	_
+158	avan	_	ADP	_	_	_	_	_	_
+159	senkannsèt	_	NUM	_	_	_	_	_	_
+160	nou	_	PRON	_	_	_	_	_	_
+161	p	_	ADV	_	_	_	_	_	_
+162	ap	_	AUX	_	_	_	_	_	_
+163	retounen	_	VERB	_	_	_	_	_	_
+164	nan	_	ADP	_	_	_	_	_	_
+165	sitiyasyon	_	NOUN	_	_	_	_	_	_
+166	avan	_	ADP	_	_	_	_	_	_
+167	karannsis	_	NUM	_	_	_	_	_	_
+
+# text = me tout travay piblikasyon m ap fè
+# source = 1d994616-73fe-403e-88dd-847698b98978__330072__332384.csv
+# sent_id = sent_70
+1	me	_	CCONJ	_	_	_	_	_	_
+2	tout	_	DET	_	_	_	_	_	_
+3	travay	_	NOUN	_	_	_	_	_	_
+4	piblikasyon	_	NOUN	_	_	_	_	_	_
+5	m	_	PRON	_	_	_	_	_	_
+6	ap	_	AUX	_	_	_	_	_	_
+7	fè	_	VERB	_	_	_	_	_	_
+
+# text = kit se te sèl lè m te nouyòk kit se libète
+# source = 1d994616-73fe-403e-88dd-847698b98978__332806__337615.csv
+# sent_id = sent_71
+1	kit	_	SCONJ	_	_	_	_	_	_
+2	se	_	AUX	_	_	_	_	_	_
+3	te	_	AUX	_	_	_	_	_	_
+4	sèl	_	ADJ	_	_	_	_	_	_
+5	lè	_	NOUN	_	_	_	_	_	_
+6	m	_	PRON	_	_	_	_	_	_
+7	te	_	AUX	_	_	_	_	_	_
+8	nouyòk	_	PROPN	_	_	_	_	_	_
+9	kit	_	SCONJ	_	_	_	_	_	_
+10	se	_	AUX	_	_	_	_	_	_
+11	libète	_	PROPN	_	_	_	_	_	_
+
+# text = lè m te lanse jounal ebdomadè ki malerezman pa la ankò
+# source = 1d994616-73fe-403e-88dd-847698b98978__337953__342374.csv
+# sent_id = sent_72
+1	lè	_	SCONJ	_	_	_	_	_	_
+2	m	_	PRON	_	_	_	_	_	_
+3	te	_	AUX	_	_	_	_	_	_
+4	lanse	_	VERB	_	_	_	_	_	_
+5	jounal	_	NOUN	_	_	_	_	_	_
+6	ebdomadè	_	ADJ	_	_	_	_	_	_
+7	ki	_	PRON	_	_	_	_	_	_
+8	malerezman	_	ADV	_	_	_	_	_	_
+9	pa	_	ADV	_	_	_	_	_	_
+10	la	_	ADV	_	_	_	_	_	_
+11	ankò	_	ADV	_	_	_	_	_	_
+
+# text = e mwen kwè gen tout yon mouvman
+# source = 1d994616-73fe-403e-88dd-847698b98978__342914__345563.csv
+# sent_id = sent_73
+1	e	_	CCONJ	_	_	_	_	_	_
+2	mwen	_	PRON	_	_	_	_	_	_
+3	kwè	_	VERB	_	_	_	_	_	_
+4	gen	_	VERB	_	_	_	_	_	_
+5	tout	_	DET	_	_	_	_	_	_
+6	yon	_	DET	_	_	_	_	_	_
+7	mouvman	_	NOUN	_	_	_	_	_	_
+
+# text = ki montre ke
+# source = 1d994616-73fe-403e-88dd-847698b98978__345935__347066.csv
+# sent_id = sent_74
+1	ki	_	PRON	_	_	_	_	_	_
+2	montre	_	VERB	_	_	_	_	_	_
+3	ke	_	SCONJ	_	_	_	_	_	_
+
+# text = pèp la swaf li kreyòl
+# source = 1d994616-73fe-403e-88dd-847698b98978__347386__349934.csv
+# sent_id = sent_75
+1	pèp	_	NOUN	_	_	_	_	_	_
+2	la	_	DET	_	_	_	_	_	_
+3	swaf	_	NOUN	_	_	_	_	_	_
+4	li	_	PRON	_	_	_	_	_	_
+5	kreyòl	_	ADJ	_	_	_	_	_	_
+
+# text = e si ou
+# source = 1d994616-73fe-403e-88dd-847698b98978__350272__352128.csv
+# sent_id = sent_76
+1	e	_	CCONJ	_	_	_	_	_	_
+2	si	_	SCONJ	_	_	_	_	_	_
+3	ou	_	PRON	_	_	_	_	_	_
+
+# text = dayè pi gwo sikse
+# source = 1d994616-73fe-403e-88dd-847698b98978__352516__354895.csv
+# sent_id = sent_77
+1	dayè	_	ADV	_	_	_	_	_	_
+2	pi	_	ADV	_	_	_	_	_	_
+3	gwo	_	ADJ	_	_	_	_	_	_
+4	sikse	_	NOUN	_	_	_	_	_	_
+
+# text = liv an ayiti se liv kreyòl
+# source = 1d994616-73fe-403e-88dd-847698b98978__355165__357797.csv
+# sent_id = sent_78
+1	liv	_	NOUN	_	_	_	_	_	_
+2	an	_	ADP	_	_	_	_	_	_
+3	ayiti	_	PROPN	_	_	_	_	_	_
+4	se	_	AUX	_	_	_	_	_	_
+5	liv	_	NOUN	_	_	_	_	_	_
+6	kreyòl	_	ADJ	_	_	_	_	_	_
+
+# text = labib
+# source = 1d994616-73fe-403e-88dd-847698b98978__358355__359098.csv
+# sent_id = sent_79
+1	labib	_	PROPN	_	_	_	_	_	_
+
+# text = avèk liv kantik
+# source = 1d994616-73fe-403e-88dd-847698b98978__359587__360667.csv
+# sent_id = sent_80
+1	avèk	_	CCONJ	_	_	_	_	_	_
+2	liv	_	NOUN	_	_	_	_	_	_
+3	kantik	_	ADJ	_	_	_	_	_	_
+
+# text = wè labib pibiye m pa konn konbyen milyon kopi deja
+# source = 1d994616-73fe-403e-88dd-847698b98978__361223__365779.csv
+# sent_id = sent_81
+1	wè	_	VERB	_	_	_	_	_	_
+2	labib	_	PROPN	_	_	_	_	_	_
+3	pibiye	_	VERB	_	_	_	_	_	_
+4	m	_	PRON	_	_	_	_	_	_
+5	pa	_	ADV	_	_	_	_	_	_
+6	konn	_	AUX	_	_	_	_	_	_
+7	konbyen	_	DET	_	_	_	_	_	_
+8	milyon	_	NOUN	_	_	_	_	_	_
+9	kopi	_	NOUN	_	_	_	_	_	_
+10	deja	_	ADV	_	_	_	_	_	_
+
+# text = depi tradiksyon ekimenik la parèt
+# source = 1d994616-73fe-403e-88dd-847698b98978__366134__369728.csv
+# sent_id = sent_82
+1	depi	_	SCONJ	_	_	_	_	_	_
+2	tradiksyon	_	NOUN	_	_	_	_	_	_
+3	ekimenik	_	ADJ	_	_	_	_	_	_
+4	la	_	DET	_	_	_	_	_	_
+5	parèt	_	VERB	_	_	_	_	_	_
+
+# text = liv kankit yo tou se tout kote ou wè liv kantik
+# source = 1d994616-73fe-403e-88dd-847698b98978__370285__374352.csv
+# sent_id = sent_83
+1	liv	_	NOUN	_	_	_	_	_	_
+2	kankit	_	ADJ	_	_	_	_	_	_
+3	yo	_	DET	_	_	_	_	_	_
+4	tou	_	ADV	_	_	_	_	_	_
+5	se	_	AUX	_	_	_	_	_	_
+6	tout	_	DET	_	_	_	_	_	_
+7	kote	_	NOUN	_	_	_	_	_	_
+8	ou	_	PRON	_	_	_	_	_	_
+9	wè	_	VERB	_	_	_	_	_	_
+10	liv	_	NOUN	_	_	_	_	_	_
+11	kantik	_	ADJ	_	_	_	_	_	_
+
+# text = sa montre gen yon
+# source = 1d994616-73fe-403e-88dd-847698b98978__374842__377070.csv
+# sent_id = sent_84
+1	sa	_	PRON	_	_	_	_	_	_
+2	montre	_	VERB	_	_	_	_	_	_
+3	gen	_	VERB	_	_	_	_	_	_
+4	yon	_	DET	_	_	_	_	_	_
+
+# text = yo nwa yo li kreyòl yo bezwen li kreyòl non sèlman sa
+# source = 1d994616-73fe-403e-88dd-847698b98978__377322__381676.csv
+# sent_id = sent_85
+1	yo	_	PRON	_	_	_	_	_	_
+2	nwa	_	NOUN	_	_	_	_	_	_
+3	yo	_	DET	_	_	_	_	_	_
+4	li	_	VERB	_	_	_	_	_	_
+5	kreyòl	_	NOUN	_	_	_	_	_	_
+6	yo	_	PRON	_	_	_	_	_	_
+7	bezwen	_	NOUN	_	_	_	_	_	_
+8	li	_	VERB	_	_	_	_	_	_
+9	kreyòl	_	NOUN	_	_	_	_	_	_
+10	non	_	ADV	_	_	_	_	_	_
+11	sèlman	_	ADV	_	_	_	_	_	_
+12	sa	_	PRON	_	_	_	_	_	_
+
+# text = men kantite moun ki konn li kreyòl
+# source = 1d994616-73fe-403e-88dd-847698b98978__381997__384764.csv
+# sent_id = sent_86
+1	men	_	CCONJ	_	_	_	_	_	_
+2	kantite	_	NOUN	_	_	_	_	_	_
+3	moun	_	NOUN	_	_	_	_	_	_
+4	ki	_	PRON	_	_	_	_	_	_
+5	konn	_	AUX	_	_	_	_	_	_
+6	li	_	VERB	_	_	_	_	_	_
+7	kreyòl	_	NOUN	_	_	_	_	_	_
+
+# text = nou li vin pi pli soutan e mwen menm mwen estime
+# source = 1d994616-73fe-403e-88dd-847698b98978__385068__389371.csv
+# sent_id = sent_87
+1	nou	_	PRON	_	_	_	_	_	_
+2	li	_	PRON	_	_	_	_	_	_
+3	vin	_	AUX	_	_	_	_	_	_
+4	pi	_	ADV	_	_	_	_	_	_
+5	pli	_	ADV	_	_	_	_	_	_
+6	soutan	_	ADV	_	_	_	_	_	_
+7	e	_	CCONJ	_	_	_	_	_	_
+8	mwen	_	PRON	_	_	_	_	_	_
+9	menm	_	ADV	_	_	_	_	_	_
+10	mwen	_	PRON	_	_	_	_	_	_
+11	estime	_	VERB	_	_	_	_	_	_
+
+# text = ke li pi wo pase yon milyon
+# source = 1d994616-73fe-403e-88dd-847698b98978__389725__391851.csv
+# sent_id = sent_88
+1	ke	_	SCONJ	_	_	_	_	_	_
+2	li	_	PRON	_	_	_	_	_	_
+3	pi	_	ADV	_	_	_	_	_	_
+4	wo	_	ADJ	_	_	_	_	_	_
+5	pase	_	ADP	_	_	_	_	_	_
+6	yon	_	DET	_	_	_	_	_	_
+7	milyon	_	NOUN	_	_	_	_	_	_
+
+# text = moun ki konn li kreyòl la byen
+# source = 1d994616-73fe-403e-88dd-847698b98978__392830__395176.csv
+# sent_id = sent_89
+1	moun	_	NOUN	_	_	_	_	_	_
+2	ki	_	PRON	_	_	_	_	_	_
+3	konn	_	AUX	_	_	_	_	_	_
+4	li	_	VERB	_	_	_	_	_	_
+5	kreyòl	_	NOUN	_	_	_	_	_	_
+6	la	_	DET	_	_	_	_	_	_
+7	byen	_	ADV	_	_	_	_	_	_
+
+# text = wi alòske no franse
+# source = 1d994616-73fe-403e-88dd-847698b98978__395497__397623.csv
+# sent_id = sent_90
+1	wi	_	INTJ	_	_	_	_	_	_
+2	alòske	_	SCONJ	_	_	_	_	_	_
+3	no	_	DET	_	_	_	_	_	_
+4	franse	_	NOUN	_	_	_	_	_	_
+
+# text = lekòl la tèlman fèt mal
+# source = 1d994616-73fe-403e-88dd-847698b98978__397910__400627.csv
+# sent_id = sent_91
+1	lekòl	_	NOUN	_	_	_	_	_	_
+2	la	_	DET	_	_	_	_	_	_
+3	tèlman	_	ADV	_	_	_	_	_	_
+4	fèt	_	VERB	_	_	_	_	_	_
+5	mal	_	ADV	_	_	_	_	_	_
+
+# text = e moun ekri fransè a mal sa fè lapèn lè wè sèten elèv
+# source = 1d994616-73fe-403e-88dd-847698b98978__401200__406684.csv
+# sent_id = sent_92
+1	e	_	CCONJ	_	_	_	_	_	_
+2	moun	_	NOUN	_	_	_	_	_	_
+3	ekri	_	VERB	_	_	_	_	_	_
+4	fransè	_	NOUN	_	_	_	_	_	_
+5	a	_	DET	_	_	_	_	_	_
+6	mal	_	ADV	_	_	_	_	_	_
+7	sa	_	PRON	_	_	_	_	_	_
+8	fè	_	VERB	_	_	_	_	_	_
+9	lapèn	_	NOUN	_	_	_	_	_	_
+10	lè	_	SCONJ	_	_	_	_	_	_
+11	wè	_	VERB	_	_	_	_	_	_
+12	sèten	_	ADJ	_	_	_	_	_	_
+13	elèv	_	NOUN	_	_	_	_	_	_
+
+# text = elèv filozofi
+# source = 1d994616-73fe-403e-88dd-847698b98978__407292__408625.csv
+# sent_id = sent_93
+1	elèv	_	NOUN	_	_	_	_	_	_
+2	filozofi	_	NOUN	_	_	_	_	_	_
+
+# text = ap ekri
+# source = 1d994616-73fe-403e-88dd-847698b98978__408878__409604.csv
+# sent_id = sent_94
+1	ap	_	AUX	_	_	_	_	_	_
+2	ekri	_	VERB	_	_	_	_	_	_
+
+# text = kote se yon fransè malouk k ap sèvi
+# source = 1d994616-73fe-403e-88dd-847698b98978__410144__412642.csv
+# sent_id = sent_95
+1	kote	_	ADV	_	_	_	_	_	_
+2	se	_	AUX	_	_	_	_	_	_
+3	yon	_	DET	_	_	_	_	_	_
+4	fransè	_	NOUN	_	_	_	_	_	_
+5	malouk	_	ADJ	_	_	_	_	_	_
+6	k	_	PRON	_	_	_	_	_	_
+7	ap	_	AUX	_	_	_	_	_	_
+8	sèvi	_	VERB	_	_	_	_	_	_
+
+# text = lè moun ap pale avèk pè ifye sou literati kreyòl li pa posib pou pa tounen sou pwoblèm lang kreyòl la kontinye ap konfwonte nan sosyete a
+# source = 1d994616-73fe-403e-88dd-847698b98978__413536__420877.csv
+# sent_id = sent_96
+1	lè	_	SCONJ	_	_	_	_	_	_
+2	moun	_	NOUN	_	_	_	_	_	_
+3	ap	_	AUX	_	_	_	_	_	_
+4	pale	_	VERB	_	_	_	_	_	_
+5	avèk	_	ADP	_	_	_	_	_	_
+6	pè	_	NOUN	_	_	_	_	_	_
+7	ifye	_	PROPN	_	_	_	_	_	_
+8	sou	_	ADP	_	_	_	_	_	_
+9	literati	_	NOUN	_	_	_	_	_	_
+10	kreyòl	_	ADJ	_	_	_	_	_	_
+11	li	_	PRON	_	_	_	_	_	_
+12	pa	_	ADV	_	_	_	_	_	_
+13	posib	_	ADJ	_	_	_	_	_	_
+14	pou	_	SCONJ	_	_	_	_	_	_
+15	pa	_	ADV	_	_	_	_	_	_
+16	tounen	_	VERB	_	_	_	_	_	_
+17	sou	_	ADP	_	_	_	_	_	_
+18	pwoblèm	_	NOUN	_	_	_	_	_	_
+19	lang	_	NOUN	_	_	_	_	_	_
+20	kreyòl	_	NOUN	_	_	_	_	_	_
+21	la	_	DET	_	_	_	_	_	_
+22	kontinye	_	VERB	_	_	_	_	_	_
+23	ap	_	AUX	_	_	_	_	_	_
+24	konfwonte	_	VERB	_	_	_	_	_	_
+25	nan	_	ADP	_	_	_	_	_	_
+26	sosyete	_	NOUN	_	_	_	_	_	_
+27	a	_	DET	_	_	_	_	_	_
+
+# text = epitou sou pwoblèm edikasyon nan lang kreyòl ann ayiti
+# source = 1d994616-73fe-403e-88dd-847698b98978__421028__424184.csv
+# sent_id = sent_97
+1	epitou	_	CCONJ	_	_	_	_	_	_
+2	sou	_	ADP	_	_	_	_	_	_
+3	pwoblèm	_	NOUN	_	_	_	_	_	_
+4	edikasyon	_	NOUN	_	_	_	_	_	_
+5	nan	_	ADP	_	_	_	_	_	_
+6	lang	_	NOUN	_	_	_	_	_	_
+7	kreyòl	_	NOUN	_	_	_	_	_	_
+8	ann	_	ADP	_	_	_	_	_	_
+9	ayiti	_	PROPN	_	_	_	_	_	_
+
+# text = byennantandu
+# source = 21bafc6c-b734-4707-9d7b-075a9a5ad83d__1120852__1121949.csv
+# sent_id = sent_98
+1	byennantandu	_	ADV	_	_	_	_	_	_
+
+# text = sa pral mande anpil sakrifis
+# source = 21bafc6c-b734-4707-9d7b-075a9a5ad83d__1122775__1125171.csv
+# sent_id = sent_99
+1	sa	_	PRON	_	_	_	_	_	_
+2	pral	_	AUX	_	_	_	_	_	_
+3	mande	_	VERB	_	_	_	_	_	_
+4	anpil	_	ADJ	_	_	_	_	_	_
+5	sakrifis	_	NOUN	_	_	_	_	_	_
+
+# text = pou travay sa fèt
+# source = 21bafc6c-b734-4707-9d7b-075a9a5ad83d__1126673__1127989.csv
+# sent_id = sent_100
+1	pou	_	SCONJ	_	_	_	_	_	_
+2	travay	_	NOUN	_	_	_	_	_	_
+3	sa	_	DET	_	_	_	_	_	_
+4	fèt	_	VERB	_	_	_	_	_	_
+
+# text = leta brazèt oblije
+# source = 21bafc6c-b734-4707-9d7b-075a9a5ad83d__1128698__1130369.csv
+# sent_id = sent_101
+1	leta	_	NOUN	_	_	_	_	_	_
+2	brazèt	_	NOUN	_	_	_	_	_	_
+3	oblije	_	VERB	_	_	_	_	_	_
+
+# text = reprann tè ki te rezève pou sa yo
+# source = 21bafc6c-b734-4707-9d7b-075a9a5ad83d__1130977__1133964.csv
+# sent_id = sent_102
+1	reprann	_	VERB	_	_	_	_	_	_
+2	tè	_	NOUN	_	_	_	_	_	_
+3	ki	_	PRON	_	_	_	_	_	_
+4	te	_	AUX	_	_	_	_	_	_
+5	rezève	_	VERB	_	_	_	_	_	_
+6	pou	_	SCONJ	_	_	_	_	_	_
+7	sa	_	PRON	_	_	_	_	_	_
+8	yo	_	PRON	_	_	_	_	_	_
+
+# text = sou de bwa wout la
+# source = 21bafc6c-b734-4707-9d7b-075a9a5ad83d__1134976__1136292.csv
+# sent_id = sent_103
+1	sou	_	ADP	_	_	_	_	_	_
+2	de	_	ADP	_	_	_	_	_	_
+3	bwa	_	NOUN	_	_	_	_	_	_
+4	wout	_	NOUN	_	_	_	_	_	_
+5	la	_	DET	_	_	_	_	_	_
+
+# text = nou gen pou nou refè
+# source = 21bafc6c-b734-4707-9d7b-075a9a5ad83d__1137963__1139279.csv
+# sent_id = sent_104
+1	nou	_	PRON	_	_	_	_	_	_
+2	gen	_	VERB	_	_	_	_	_	_
+3	pou	_	SCONJ	_	_	_	_	_	_
+4	nou	_	PRON	_	_	_	_	_	_
+5	refè	_	VERB	_	_	_	_	_	_
+
+# text = pon lamanten-an
+# source = 21bafc6c-b734-4707-9d7b-075a9a5ad83d__1139701__1140865.csv
+# sent_id = sent_105
+1	pon	_	NOUN	_	_	_	_	_	_
+2	lamanten	_	PROPN	_	_	_	_	_	_
+3	an	_	DET	_	_	_	_	_	_
+
+# text = avèk yon gwo chèf
+# source = 21bafc6c-b734-4707-9d7b-075a9a5ad83d__1141321__1142604.csv
+# sent_id = sent_106
+1	avèk	_	ADP	_	_	_	_	_	_
+2	yon	_	DET	_	_	_	_	_	_
+3	gwo	_	ADJ	_	_	_	_	_	_
+4	chèf	_	NOUN	_	_	_	_	_	_
+
+# text = e katrevendiznèf la
+# source = 21bafc6c-b734-4707-9d7b-075a9a5ad83d__1144156__1146299.csv
+# sent_id = sent_107
+1	e	_	CCONJ	_	_	_	_	_	_
+2	katrevendiznèf	_	NUM	_	_	_	_	_	_
+3	la	_	ADV	_	_	_	_	_	_
+
+# text = tout travay sa yo ap koute sèt milyon dola ameriken plis pase san ven milyon goud
+# source = 21bafc6c-b734-4707-9d7b-075a9a5ad83d__1148324__1155732.csv
+# sent_id = sent_108
+1	tout	_	DET	_	_	_	_	_	_
+2	travay	_	NOUN	_	_	_	_	_	_
+3	sa	_	DET	_	_	_	_	_	_
+4	yo	_	DET	_	_	_	_	_	_
+5	ap	_	AUX	_	_	_	_	_	_
+6	koute	_	VERB	_	_	_	_	_	_
+7	sèt	_	NUM	_	_	_	_	_	_
+8	milyon	_	NOUN	_	_	_	_	_	_
+9	dola	_	NOUN	_	_	_	_	_	_
+10	ameriken	_	ADJ	_	_	_	_	_	_
+11	plis	_	ADV	_	_	_	_	_	_
+12	pase	_	VERB	_	_	_	_	_	_
+13	san	_	NUM	_	_	_	_	_	_
+14	ven	_	NUM	_	_	_	_	_	_
+15	milyon	_	NOUN	_	_	_	_	_	_
+16	goud	_	NOUN	_	_	_	_	_	_
+
+# text = kevin di nou
+# source = 21bafc6c-b734-4707-9d7b-075a9a5ad83d__1156998__1158078.csv
+# sent_id = sent_109
+1	kevin	_	VERB	_	_	_	_	_	_
+2	di	_	VERB	_	_	_	_	_	_
+3	nou	_	PRON	_	_	_	_	_	_
+
+# text = kòb la la deja semèn pase a
+# source = 21bafc6c-b734-4707-9d7b-075a9a5ad83d__1158145__1160693.csv
+# sent_id = sent_110
+1	kòb	_	NOUN	_	_	_	_	_	_
+2	la	_	DET	_	_	_	_	_	_
+3	la	_	ADV	_	_	_	_	_	_
+4	deja	_	ADV	_	_	_	_	_	_
+5	semèn	_	NOUN	_	_	_	_	_	_
+6	pase	_	ADJ	_	_	_	_	_	_
+7	a	_	DET	_	_	_	_	_	_
+
+# text = travo piblik te fè yon repora yon reparasyon bò lawochèl la
+# source = 21bafc6c-b734-4707-9d7b-075a9a5ad83d__1161301__1165014.csv
+# sent_id = sent_111
+1	travo	_	NOUN	_	_	_	_	_	_
+2	piblik	_	ADJ	_	_	_	_	_	_
+3	te	_	AUX	_	_	_	_	_	_
+4	fè	_	VERB	_	_	_	_	_	_
+5	yon	_	DET	_	_	_	_	_	_
+6	repora	_	NOUN	_	_	_	_	_	_
+7	yon	_	DET	_	_	_	_	_	_
+8	reparasyon	_	NOUN	_	_	_	_	_	_
+9	bò	_	ADP	_	_	_	_	_	_
+10	lawochèl	_	PROPN	_	_	_	_	_	_
+11	la	_	DET	_	_	_	_	_	_
+
+# text = sa montre tou kijan avèk yon sèl wout li difisil pou fè kèlkeswa travay sou wout kafou
+# source = 21bafc6c-b734-4707-9d7b-075a9a5ad83d__1165739__1173637.csv
+# sent_id = sent_112
+1	sa	_	PRON	_	_	_	_	_	_
+2	montre	_	VERB	_	_	_	_	_	_
+3	tou	_	ADV	_	_	_	_	_	_
+4	kijan	_	SCONJ	_	_	_	_	_	_
+5	avèk	_	ADP	_	_	_	_	_	_
+6	yon	_	DET	_	_	_	_	_	_
+7	sèl	_	ADJ	_	_	_	_	_	_
+8	wout	_	NOUN	_	_	_	_	_	_
+9	li	_	PRON	_	_	_	_	_	_
+10	difisil	_	ADJ	_	_	_	_	_	_
+11	pou	_	SCONJ	_	_	_	_	_	_
+12	fè	_	VERB	_	_	_	_	_	_
+13	kèlkeswa	_	DET	_	_	_	_	_	_
+14	travay	_	NOUN	_	_	_	_	_	_
+15	sou	_	ADP	_	_	_	_	_	_
+16	wout	_	NOUN	_	_	_	_	_	_
+17	kafou	_	PROPN	_	_	_	_	_	_
+
+# text = prezidan jan bètran aristid fè remake yon plan pou sabwote pwojè li yo e sitou sa ki konsène wout li rele l sabotaj politik prezidan asire popilasyon an pwojè sa pral reyalize men li kanmenm konte sou pasyans ak kolaborasyon popilasyon kafou an pou yo pa sispann veye travay la pou l byen mache
+# source = 21bafc6c-b734-4707-9d7b-075a9a5ad83d__1173923__1193025.csv
+# sent_id = sent_113
+1	prezidan	_	NOUN	_	_	_	_	_	_
+2	jan	_	PROPN	_	_	_	_	_	_
+3	bètran	_	PROPN	_	_	_	_	_	_
+4	aristid	_	PROPN	_	_	_	_	_	_
+5	fè	_	VERB	_	_	_	_	_	_
+6	remake	_	VERB	_	_	_	_	_	_
+7	yon	_	DET	_	_	_	_	_	_
+8	plan	_	NOUN	_	_	_	_	_	_
+9	pou	_	SCONJ	_	_	_	_	_	_
+10	sabwote	_	VERB	_	_	_	_	_	_
+11	pwojè	_	NOUN	_	_	_	_	_	_
+12	li	_	PRON	_	_	_	_	_	_
+13	yo	_	DET	_	_	_	_	_	_
+14	e	_	CCONJ	_	_	_	_	_	_
+15	sitou	_	ADV	_	_	_	_	_	_
+16	sa	_	PRON	_	_	_	_	_	_
+17	ki	_	PRON	_	_	_	_	_	_
+18	konsène	_	VERB	_	_	_	_	_	_
+19	wout	_	NOUN	_	_	_	_	_	_
+20	li	_	PRON	_	_	_	_	_	_
+21	rele	_	VERB	_	_	_	_	_	_
+22	l	_	PRON	_	_	_	_	_	_
+23	sabotaj	_	NOUN	_	_	_	_	_	_
+24	politik	_	ADJ	_	_	_	_	_	_
+25	prezidan	_	NOUN	_	_	_	_	_	_
+26	asire	_	VERB	_	_	_	_	_	_
+27	popilasyon	_	NOUN	_	_	_	_	_	_
+28	an	_	DET	_	_	_	_	_	_
+29	pwojè	_	NOUN	_	_	_	_	_	_
+30	sa	_	PRON	_	_	_	_	_	_
+31	pral	_	AUX	_	_	_	_	_	_
+32	reyalize	_	VERB	_	_	_	_	_	_
+33	men	_	CCONJ	_	_	_	_	_	_
+34	li	_	PRON	_	_	_	_	_	_
+35	kanmenm	_	ADV	_	_	_	_	_	_
+36	konte	_	VERB	_	_	_	_	_	_
+37	sou	_	ADP	_	_	_	_	_	_
+38	pasyans	_	NOUN	_	_	_	_	_	_
+39	ak	_	CCONJ	_	_	_	_	_	_
+40	kolaborasyon	_	NOUN	_	_	_	_	_	_
+41	popilasyon	_	NOUN	_	_	_	_	_	_
+42	kafou	_	PROPN	_	_	_	_	_	_
+43	an	_	DET	_	_	_	_	_	_
+44	pou	_	SCONJ	_	_	_	_	_	_
+45	yo	_	PRON	_	_	_	_	_	_
+46	pa	_	ADV	_	_	_	_	_	_
+47	sispann	_	VERB	_	_	_	_	_	_
+48	veye	_	VERB	_	_	_	_	_	_
+49	travay	_	NOUN	_	_	_	_	_	_
+50	la	_	DET	_	_	_	_	_	_
+51	pou	_	SCONJ	_	_	_	_	_	_
+52	l	_	PRON	_	_	_	_	_	_
+53	byen	_	ADV	_	_	_	_	_	_
+54	mache	_	VERB	_	_	_	_	_	_
+
+# text = nou kapab konstate atravè peyi a gen plizyè travay mwen anonse gen kòb pou yo pa la transparans epi travay sa yo pa fè
+# source = 21bafc6c-b734-4707-9d7b-075a9a5ad83d__1193212__1202459.csv
+# sent_id = sent_114
+1	nou	_	PRON	_	_	_	_	_	_
+2	kapab	_	AUX	_	_	_	_	_	_
+3	konstate	_	VERB	_	_	_	_	_	_
+4	atravè	_	ADP	_	_	_	_	_	_
+5	peyi	_	NOUN	_	_	_	_	_	_
+6	a	_	DET	_	_	_	_	_	_
+7	gen	_	VERB	_	_	_	_	_	_
+8	plizyè	_	DET	_	_	_	_	_	_
+9	travay	_	NOUN	_	_	_	_	_	_
+10	mwen	_	PRON	_	_	_	_	_	_
+11	anonse	_	VERB	_	_	_	_	_	_
+12	gen	_	VERB	_	_	_	_	_	_
+13	kòb	_	NOUN	_	_	_	_	_	_
+14	pou	_	SCONJ	_	_	_	_	_	_
+15	yo	_	PRON	_	_	_	_	_	_
+16	pa	_	ADV	_	_	_	_	_	_
+17	la	_	DET	_	_	_	_	_	_
+18	transparans	_	NOUN	_	_	_	_	_	_
+19	epi	_	CCONJ	_	_	_	_	_	_
+20	travay	_	NOUN	_	_	_	_	_	_
+21	sa	_	DET	_	_	_	_	_	_
+22	yo	_	DET	_	_	_	_	_	_
+23	pa	_	ADV	_	_	_	_	_	_
+24	fè	_	VERB	_	_	_	_	_	_
+
+# text = sa daprè nou menm ki pase lè travay sa yo pa fèt
+# source = 21bafc6c-b734-4707-9d7b-075a9a5ad83d__1204113__1207049.csv
+# sent_id = sent_115
+1	sa	_	PRON	_	_	_	_	_	_
+2	daprè	_	ADP	_	_	_	_	_	_
+3	nou	_	PRON	_	_	_	_	_	_
+4	menm	_	ADJ	_	_	_	_	_	_
+5	ki	_	PRON	_	_	_	_	_	_
+6	pase	_	VERB	_	_	_	_	_	_
+7	lè	_	SCONJ	_	_	_	_	_	_
+8	travay	_	NOUN	_	_	_	_	_	_
+9	sa	_	DET	_	_	_	_	_	_
+10	yo	_	DET	_	_	_	_	_	_
+11	pa	_	ADV	_	_	_	_	_	_
+12	fèt	_	VERB	_	_	_	_	_	_
+
+# text = nou manje kòb ebò
+# source = 21bafc6c-b734-4707-9d7b-075a9a5ad83d__1209209__1210340.csv
+# sent_id = sent_116
+1	nou	_	PRON	_	_	_	_	_	_
+2	manje	_	VERB	_	_	_	_	_	_
+3	kòb	_	NOUN	_	_	_	_	_	_
+4	ebò	_	NOUN	_	_	_	_	_	_
+
+# text = sa nou panse fèt lè konsa
+# source = 21bafc6c-b734-4707-9d7b-075a9a5ad83d__1212398__1213984.csv
+# sent_id = sent_117
+1	sa	_	PRON	_	_	_	_	_	_
+2	nou	_	PRON	_	_	_	_	_	_
+3	panse	_	VERB	_	_	_	_	_	_
+4	fèt	_	VERB	_	_	_	_	_	_
+5	lè	_	ADV	_	_	_	_	_	_
+6	konsa	_	ADV	_	_	_	_	_	_
+
+# text = èske gen sabotaj politik ki kapab fèt tou
+# source = 21bafc6c-b734-4707-9d7b-075a9a5ad83d__1217545__1220583.csv
+# sent_id = sent_118
+1	èske	_	ADV	_	_	_	_	_	_
+2	gen	_	VERB	_	_	_	_	_	_
+3	sabotaj	_	NOUN	_	_	_	_	_	_
+4	politik	_	ADJ	_	_	_	_	_	_
+5	ki	_	PRON	_	_	_	_	_	_
+6	kapab	_	AUX	_	_	_	_	_	_
+7	fèt	_	VERB	_	_	_	_	_	_
+8	tou	_	ADV	_	_	_	_	_	_
+
+# text = èske gen sabotaj politik pou fè pèp la rele anba
+# source = 21bafc6c-b734-4707-9d7b-075a9a5ad83d__1221916__1225325.csv
+# sent_id = sent_119
+1	èske	_	ADV	_	_	_	_	_	_
+2	gen	_	VERB	_	_	_	_	_	_
+3	sabotaj	_	NOUN	_	_	_	_	_	_
+4	politik	_	ADJ	_	_	_	_	_	_
+5	pou	_	SCONJ	_	_	_	_	_	_
+6	fè	_	VERB	_	_	_	_	_	_
+7	pèp	_	NOUN	_	_	_	_	_	_
+8	la	_	DET	_	_	_	_	_	_
+9	rele	_	VERB	_	_	_	_	_	_
+10	anba	_	ADP	_	_	_	_	_	_
+
+# text = m te ee ee
+# source = 21bafc6c-b734-4707-9d7b-075a9a5ad83d__1225578__1227181.csv
+# sent_id = sent_120
+1	m	_	PRON	_	_	_	_	_	_
+2	te	_	AUX	_	_	_	_	_	_
+3	ee	_	INTJ	_	_	_	_	_	_
+4	ee	_	INTJ	_	_	_	_	_	_
+
+# text = èske
+# source = 21bafc6c-b734-4707-9d7b-075a9a5ad83d__1227603__1228497.csv
+# sent_id = sent_121
+1	èske	_	ADV	_	_	_	_	_	_
+
+# text = e zanmi oditè nou regrèt ke moun k ap soufri sou liy k ap soufri sou liy yo nou pa ka pran yo malerezman lè nou fini lontan
+# source = 3e09adb3-5d31-43ee-bb92-7bf9b33bebc6__100994__108031.csv
+# sent_id = sent_122
+1	e	_	CCONJ	_	_	_	_	_	_
+2	zanmi	_	NOUN	_	_	_	_	_	_
+3	oditè	_	NOUN	_	_	_	_	_	_
+4	nou	_	PRON	_	_	_	_	_	_
+5	regrèt	_	VERB	_	_	_	_	_	_
+6	ke	_	SCONJ	_	_	_	_	_	_
+7	moun	_	NOUN	_	_	_	_	_	_
+8	k	_	PRON	_	_	_	_	_	_
+9	ap	_	AUX	_	_	_	_	_	_
+10	soufri	_	VERB	_	_	_	_	_	_
+11	sou	_	ADP	_	_	_	_	_	_
+12	liy	_	NOUN	_	_	_	_	_	_
+13	k	_	PRON	_	_	_	_	_	_
+14	ap	_	AUX	_	_	_	_	_	_
+15	soufri	_	VERB	_	_	_	_	_	_
+16	sou	_	ADP	_	_	_	_	_	_
+17	liy	_	NOUN	_	_	_	_	_	_
+18	yo	_	DET	_	_	_	_	_	_
+19	nou	_	PRON	_	_	_	_	_	_
+20	pa	_	ADV	_	_	_	_	_	_
+21	ka	_	AUX	_	_	_	_	_	_
+22	pran	_	VERB	_	_	_	_	_	_
+23	yo	_	PRON	_	_	_	_	_	_
+24	malerezman	_	ADV	_	_	_	_	_	_
+25	lè	_	SCONJ	_	_	_	_	_	_
+26	nou	_	PRON	_	_	_	_	_	_
+27	fini	_	VERB	_	_	_	_	_	_
+28	lontan	_	ADV	_	_	_	_	_	_
+
+# text = nou eskize nou tan an te twò kout se vre k nou gen anpil lòt bagay nou ta gen pou n di
+# source = 3e09adb3-5d31-43ee-bb92-7bf9b33bebc6__108419__113347.csv
+# sent_id = sent_123
+1	nou	_	PRON	_	_	_	_	_	_
+2	eskize	_	VERB	_	_	_	_	_	_
+3	nou	_	PRON	_	_	_	_	_	_
+4	tan	_	NOUN	_	_	_	_	_	_
+5	an	_	DET	_	_	_	_	_	_
+6	te	_	AUX	_	_	_	_	_	_
+7	twò	_	ADV	_	_	_	_	_	_
+8	kout	_	ADJ	_	_	_	_	_	_
+9	se	_	AUX	_	_	_	_	_	_
+10	vre	_	ADJ	_	_	_	_	_	_
+11	k	_	PRON	_	_	_	_	_	_
+12	nou	_	PRON	_	_	_	_	_	_
+13	gen	_	VERB	_	_	_	_	_	_
+14	anpil	_	ADJ	_	_	_	_	_	_
+15	lòt	_	NOUN	_	_	_	_	_	_
+16	bagay	_	NOUN	_	_	_	_	_	_
+17	nou	_	PRON	_	_	_	_	_	_
+18	ta	_	AUX	_	_	_	_	_	_
+19	gen	_	VERB	_	_	_	_	_	_
+20	pou	_	SCONJ	_	_	_	_	_	_
+21	n	_	PRON	_	_	_	_	_	_
+22	di	_	VERB	_	_	_	_	_	_
+
+# text = malerezman jan n-t ap di l la tan an twò kout
+# source = 3e09adb3-5d31-43ee-bb92-7bf9b33bebc6__113735__116097.csv
+# sent_id = sent_124
+1	malerezman	_	ADV	_	_	_	_	_	_
+2	jan	_	SCONJ	_	_	_	_	_	_
+3	n	_	PRON	_	_	_	_	_	_
+4	t	_	AUX	_	_	_	_	_	_
+5	ap	_	AUX	_	_	_	_	_	_
+6	di	_	VERB	_	_	_	_	_	_
+7	l	_	PRON	_	_	_	_	_	_
+8	la	_	ADV	_	_	_	_	_	_
+9	tan	_	NOUN	_	_	_	_	_	_
+10	an	_	DET	_	_	_	_	_	_
+11	twò	_	ADV	_	_	_	_	_	_
+12	kout	_	ADJ	_	_	_	_	_	_
+
+# text = nou remèsye prensipalman envite nou ki te envite nou yo ki te reponn a envitasyon nou
+# source = 3e09adb3-5d31-43ee-bb92-7bf9b33bebc6__116688__121936.csv
+# sent_id = sent_125
+1	nou	_	PRON	_	_	_	_	_	_
+2	remèsye	_	VERB	_	_	_	_	_	_
+3	prensipalman	_	ADV	_	_	_	_	_	_
+4	envite	_	NOUN	_	_	_	_	_	_
+5	nou	_	PRON	_	_	_	_	_	_
+6	ki	_	PRON	_	_	_	_	_	_
+7	te	_	AUX	_	_	_	_	_	_
+8	envite	_	VERB	_	_	_	_	_	_
+9	nou	_	PRON	_	_	_	_	_	_
+10	yo	_	PRON	_	_	_	_	_	_
+11	ki	_	PRON	_	_	_	_	_	_
+12	te	_	AUX	_	_	_	_	_	_
+13	reponn	_	VERB	_	_	_	_	_	_
+14	a	_	ADP	_	_	_	_	_	_
+15	envitasyon	_	NOUN	_	_	_	_	_	_
+16	nou	_	PRON	_	_	_	_	_	_
+
+# text = mesye sentibè mesye liben mesye lovensri pyè antwàn
+# source = 3e09adb3-5d31-43ee-bb92-7bf9b33bebc6__122493__125919.csv
+# sent_id = sent_126
+1	mesye	_	NOUN	_	_	_	_	_	_
+2	sentibè	_	PROPN	_	_	_	_	_	_
+3	mesye	_	NOUN	_	_	_	_	_	_
+4	liben	_	PROPN	_	_	_	_	_	_
+5	mesye	_	NOUN	_	_	_	_	_	_
+6	lovensri	_	PROPN	_	_	_	_	_	_
+7	pyè	_	PROPN	_	_	_	_	_	_
+8	antwàn	_	PROPN	_	_	_	_	_	_
+
+# text = li g-on danje
+# source = 3e09adb3-5d31-43ee-bb92-7bf9b33bebc6__12535__13632.csv
+# sent_id = sent_127
+1	li	_	PRON	_	_	_	_	_	_
+2	g	_	VERB	_	_	_	_	_	_
+3	on	_	DET	_	_	_	_	_	_
+4	danje	_	NOUN	_	_	_	_	_	_
+
+# text = nou di nou mèsi e tout zanmi oditè ann ayiti avèk a letranje ki t ap
+# source = 3e09adb3-5d31-43ee-bb92-7bf9b33bebc6__126222__129800.csv
+# sent_id = sent_128
+1	nou	_	PRON	_	_	_	_	_	_
+2	di	_	VERB	_	_	_	_	_	_
+3	nou	_	PRON	_	_	_	_	_	_
+4	mèsi	_	INTJ	_	_	_	_	_	_
+5	e	_	CCONJ	_	_	_	_	_	_
+6	tout	_	DET	_	_	_	_	_	_
+7	zanmi	_	NOUN	_	_	_	_	_	_
+8	oditè	_	NOUN	_	_	_	_	_	_
+9	ann	_	ADP	_	_	_	_	_	_
+10	ayiti	_	PROPN	_	_	_	_	_	_
+11	avèk	_	CCONJ	_	_	_	_	_	_
+12	a	_	ADP	_	_	_	_	_	_
+13	letranje	_	NOUN	_	_	_	_	_	_
+14	ki	_	PRON	_	_	_	_	_	_
+15	t	_	AUX	_	_	_	_	_	_
+16	ap	_	AUX	_	_	_	_	_	_
+
+# text = koute ki te rele pou patisipe nan emisyon sa nou di nou mèsi
+# source = 3e09adb3-5d31-43ee-bb92-7bf9b33bebc6__130053__133681.csv
+# sent_id = sent_129
+1	koute	_	VERB	_	_	_	_	_	_
+2	ki	_	PRON	_	_	_	_	_	_
+3	te	_	AUX	_	_	_	_	_	_
+4	rele	_	VERB	_	_	_	_	_	_
+5	pou	_	SCONJ	_	_	_	_	_	_
+6	patisipe	_	NOUN	_	_	_	_	_	_
+7	nan	_	ADP	_	_	_	_	_	_
+8	emisyon	_	NOUN	_	_	_	_	_	_
+9	sa	_	DET	_	_	_	_	_	_
+10	nou	_	PRON	_	_	_	_	_	_
+11	di	_	VERB	_	_	_	_	_	_
+12	nou	_	PRON	_	_	_	_	_	_
+13	mèsi	_	INTJ	_	_	_	_	_	_
+
+# text = n ale
+# source = 3e09adb3-5d31-43ee-bb92-7bf9b33bebc6__134322__134896.csv
+# sent_id = sent_130
+1	n	_	PRON	_	_	_	_	_	_
+2	ale	_	VERB	_	_	_	_	_	_
+
+# text = n a wè semèn pwochèn pou yon lòt emisyon pawòl la pale mèsi anpil
+# source = 3e09adb3-5d31-43ee-bb92-7bf9b33bebc6__135217__138457.csv
+# sent_id = sent_131
+1	n	_	PRON	_	_	_	_	_	_
+2	a	_	DET	_	_	_	_	_	_
+3	wè	_	VERB	_	_	_	_	_	_
+4	semèn	_	NOUN	_	_	_	_	_	_
+5	pwochèn	_	NOUN	_	_	_	_	_	_
+6	pou	_	SCONJ	_	_	_	_	_	_
+7	yon	_	DET	_	_	_	_	_	_
+8	lòt	_	ADJ	_	_	_	_	_	_
+9	emisyon	_	NOUN	_	_	_	_	_	_
+10	pawòl	_	NOUN	_	_	_	_	_	_
+11	la	_	DET	_	_	_	_	_	_
+12	pale	_	VERB	_	_	_	_	_	_
+13	mèsi	_	INTJ	_	_	_	_	_	_
+14	anpil	_	ADV	_	_	_	_	_	_
+
+# text = li g-on danje li danje pou tout moun ki anndan an pou akize yo pou avoka d defans pou ministè piblik pou dwayen pou tout moun donk mwen ka kriyé sa an desizyon de sajès ke pou yo ta entèdi tout zam anndan ansent la sòf polisye ki ap ki an tenu k ap asire de sekirite a e m-kwè k sa fèt tout kote
+# source = 3e09adb3-5d31-43ee-bb92-7bf9b33bebc6__14780__37595.csv
+# sent_id = sent_132
+1	li	_	PRON	_	_	_	_	_	_
+2	g	_	VERB	_	_	_	_	_	_
+3	on	_	DET	_	_	_	_	_	_
+4	danje	_	VERB	_	_	_	_	_	_
+5	li	_	PRON	_	_	_	_	_	_
+6	danje	_	VERB	_	_	_	_	_	_
+7	pou	_	SCONJ	_	_	_	_	_	_
+8	tout	_	DET	_	_	_	_	_	_
+9	moun	_	NOUN	_	_	_	_	_	_
+10	ki	_	PRON	_	_	_	_	_	_
+11	anndan	_	ADP	_	_	_	_	_	_
+12	an	_	PRON	_	_	_	_	_	_
+13	pou	_	SCONJ	_	_	_	_	_	_
+14	akize	_	VERB	_	_	_	_	_	_
+15	yo	_	PRON	_	_	_	_	_	_
+16	pou	_	SCONJ	_	_	_	_	_	_
+17	avoka	_	NOUN	_	_	_	_	_	_
+18	d	_	DET	_	_	_	_	_	_
+19	defans	_	NOUN	_	_	_	_	_	_
+20	pou	_	SCONJ	_	_	_	_	_	_
+21	ministè	_	NOUN	_	_	_	_	_	_
+22	piblik	_	ADJ	_	_	_	_	_	_
+23	pou	_	SCONJ	_	_	_	_	_	_
+24	dwayen	_	NOUN	_	_	_	_	_	_
+25	pou	_	SCONJ	_	_	_	_	_	_
+26	tout	_	DET	_	_	_	_	_	_
+27	moun	_	NOUN	_	_	_	_	_	_
+28	donk	_	DET	_	_	_	_	_	_
+29	mwen	_	PRON	_	_	_	_	_	_
+30	ka	_	AUX	_	_	_	_	_	_
+31	kriyé	_	VERB	_	_	_	_	_	_
+32	sa	_	PRON	_	_	_	_	_	_
+33	an	_	ADP	_	_	_	_	_	_
+34	desizyon	_	NOUN	_	_	_	_	_	_
+35	de	_	ADP	_	_	_	_	_	_
+36	sajès	_	NOUN	_	_	_	_	_	_
+37	ke	_	SCONJ	_	_	_	_	_	_
+38	pou	_	SCONJ	_	_	_	_	_	_
+39	yo	_	PRON	_	_	_	_	_	_
+40	ta	_	AUX	_	_	_	_	_	_
+41	entèdi	_	VERB	_	_	_	_	_	_
+42	tout	_	DET	_	_	_	_	_	_
+43	zam	_	NOUN	_	_	_	_	_	_
+44	anndan	_	ADP	_	_	_	_	_	_
+45	ansent	_	NOUN	_	_	_	_	_	_
+46	la	_	DET	_	_	_	_	_	_
+47	sòf	_	ADP	_	_	_	_	_	_
+48	polisye	_	NOUN	_	_	_	_	_	_
+49	ki	_	PRON	_	_	_	_	_	_
+50	ap	_	AUX	_	_	_	_	_	_
+51	ki	_	PRON	_	_	_	_	_	_
+52	an	_	ADP	_	_	_	_	_	_
+53	tenu	_	NOUN	_	_	_	_	_	_
+54	k	_	PRON	_	_	_	_	_	_
+55	ap	_	AUX	_	_	_	_	_	_
+56	asire	_	VERB	_	_	_	_	_	_
+57	de	_	ADP	_	_	_	_	_	_
+58	sekirite	_	NOUN	_	_	_	_	_	_
+59	a	_	DET	_	_	_	_	_	_
+60	e	_	CCONJ	_	_	_	_	_	_
+61	m	_	PRON	_	_	_	_	_	_
+62	kwè	_	VERB	_	_	_	_	_	_
+63	k	_	PRON	_	_	_	_	_	_
+64	sa	_	PRON	_	_	_	_	_	_
+65	fèt	_	VERB	_	_	_	_	_	_
+66	tout	_	DET	_	_	_	_	_	_
+67	kote	_	NOUN	_	_	_	_	_	_
+
+# text = pawòl la dwat egoch pawòl la tèt anba
+# source = 3e09adb3-5d31-43ee-bb92-7bf9b33bebc6__147957__150016.csv
+# sent_id = sent_133
+1	pawòl	_	NOUN	_	_	_	_	_	_
+2	la	_	DET	_	_	_	_	_	_
+3	dwat	_	ADJ	_	_	_	_	_	_
+4	egoch	_	ADJ	_	_	_	_	_	_
+5	pawòl	_	NOUN	_	_	_	_	_	_
+6	la	_	DET	_	_	_	_	_	_
+7	tèt	_	NOUN	_	_	_	_	_	_
+8	anba	_	ADP	_	_	_	_	_	_
+
+# text = pawòl la douvan dèyè
+# source = 3e09adb3-5d31-43ee-bb92-7bf9b33bebc6__150100__151146.csv
+# sent_id = sent_134
+1	pawòl	_	NOUN	_	_	_	_	_	_
+2	la	_	DET	_	_	_	_	_	_
+3	douvan	_	ADP	_	_	_	_	_	_
+4	dèyè	_	ADJ	_	_	_	_	_	_
+
+# text = ak radyo ayiti
+# source = 3e09adb3-5d31-43ee-bb92-7bf9b33bebc6__151636__152699.csv
+# sent_id = sent_135
+1	ak	_	CCONJ	_	_	_	_	_	_
+2	radyo	_	NOUN	_	_	_	_	_	_
+3	ayiti	_	PROPN	_	_	_	_	_	_
+
+# text = pawòl la klè
+# source = 3e09adb3-5d31-43ee-bb92-7bf9b33bebc6__153104__154133.csv
+# sent_id = sent_136
+1	pawòl	_	NOUN	_	_	_	_	_	_
+2	la	_	DET	_	_	_	_	_	_
+3	klè	_	ADJ	_	_	_	_	_	_
+
+# text = mwen p
+# source = 3e09adb3-5d31-43ee-bb92-7bf9b33bebc6__38708__38978.csv
+# sent_id = sent_137
+1	mwen	_	PRON	_	_	_	_	_	_
+2	p	_	ADV	_	_	_	_	_	_
+
+# text = poukisa pou sa pa ka fèt isit
+# source = 3e09adb3-5d31-43ee-bb92-7bf9b33bebc6__38978__40379.csv
+# sent_id = sent_138
+1	poukisa	_	PRON	_	_	_	_	_	_
+2	pou	_	SCONJ	_	_	_	_	_	_
+3	sa	_	PRON	_	_	_	_	_	_
+4	pa	_	ADV	_	_	_	_	_	_
+5	ka	_	AUX	_	_	_	_	_	_
+6	fèt	_	VERB	_	_	_	_	_	_
+7	isit	_	ADV	_	_	_	_	_	_
+
+# text = mhm mesye Lovensri Pyè Antwàn pou n fini
+# source = 3e09adb3-5d31-43ee-bb92-7bf9b33bebc6__40480__42184.csv
+# sent_id = sent_139
+1	euh	_	INTJ	_	_	_	_	_	_
+2	mesye	_	NOUN	_	_	_	_	_	_
+3	Lovensri	_	PROPN	_	_	_	_	_	_
+4	Pyè	_	PROPN	_	_	_	_	_	_
+5	Antwàn	_	PROPN	_	_	_	_	_	_
+6	pou	_	SCONJ	_	_	_	_	_	_
+7	n	_	PRON	_	_	_	_	_	_
+8	fini	_	VERB	_	_	_	_	_	_
+
+# text = m dakò avèk sa de premye entvnan sòt di la a e m kwè k i fo ke g-on desizyon ke otorite yo pran
+# source = 3e09adb3-5d31-43ee-bb92-7bf9b33bebc6__42269__50740.csv
+# sent_id = sent_140
+1	m	_	PRON	_	_	_	_	_	_
+2	dakò	_	ADJ	_	_	_	_	_	_
+3	avèk	_	ADP	_	_	_	_	_	_
+4	sa	_	PRON	_	_	_	_	_	_
+5	de	_	DET	_	_	_	_	_	_
+6	premye	_	ADJ	_	_	_	_	_	_
+7	entvnan	_	NOUN	_	_	_	_	_	_
+8	sòt	_	VERB	_	_	_	_	_	_
+9	di	_	VERB	_	_	_	_	_	_
+10	la	_	ADV	_	_	_	_	_	_
+11	a	_	DET	_	_	_	_	_	_
+12	e	_	CCONJ	_	_	_	_	_	_
+13	m	_	PRON	_	_	_	_	_	_
+14	kwè	_	VERB	_	_	_	_	_	_
+15	k	_	PRON	_	_	_	_	_	_
+16	i	_	PRON	_	_	_	_	_	_
+17	fo	_	VERB	_	_	_	_	_	_
+18	ke	_	SCONJ	_	_	_	_	_	_
+19	g	_	VERB	_	_	_	_	_	_
+20	on	_	DET	_	_	_	_	_	_
+21	desizyon	_	NOUN	_	_	_	_	_	_
+22	ke	_	SCONJ	_	_	_	_	_	_
+23	otorite	_	NOUN	_	_	_	_	_	_
+24	yo	_	DET	_	_	_	_	_	_
+25	pran	_	VERB	_	_	_	_	_	_
+
+# text = pa antenu se sèl konsa yo kapab jere l paske si yo kite yon moun an sivil rantre avèk zam w oblije kite tout moun e
+# source = 3e09adb3-5d31-43ee-bb92-7bf9b33bebc6__4385__12485.csv
+# sent_id = sent_141
+1	pa	_	ADV	_	_	_	_	_	_
+2	antenu	_	VERB	_	_	_	_	_	_
+3	se	_	AUX	_	_	_	_	_	_
+4	sèl	_	ADJ	_	_	_	_	_	_
+5	konsa	_	ADV	_	_	_	_	_	_
+6	yo	_	PRON	_	_	_	_	_	_
+7	kapab	_	AUX	_	_	_	_	_	_
+8	jere	_	VERB	_	_	_	_	_	_
+9	l	_	PRON	_	_	_	_	_	_
+10	paske	_	SCONJ	_	_	_	_	_	_
+11	si	_	SCONJ	_	_	_	_	_	_
+12	yo	_	PRON	_	_	_	_	_	_
+13	kite	_	VERB	_	_	_	_	_	_
+14	yon	_	DET	_	_	_	_	_	_
+15	moun	_	NOUN	_	_	_	_	_	_
+16	an	_	ADP	_	_	_	_	_	_
+17	sivil	_	ADJ	_	_	_	_	_	_
+18	rantre	_	VERB	_	_	_	_	_	_
+19	avèk	_	ADP	_	_	_	_	_	_
+20	zam	_	NOUN	_	_	_	_	_	_
+21	w	_	PRON	_	_	_	_	_	_
+22	oblije	_	VERB	_	_	_	_	_	_
+23	kite	_	VERB	_	_	_	_	_	_
+24	tout	_	DET	_	_	_	_	_	_
+25	moun	_	NOUN	_	_	_	_	_	_
+26	e	_	CCONJ	_	_	_	_	_	_
+
+# text = pou kapab amelyore sitiyasyon sa setadi kesyon sikilasyon zam anndan tribinal la pandan dewoulman seyans lan
+# source = 3e09adb3-5d31-43ee-bb92-7bf9b33bebc6__51162__57845.csv
+# sent_id = sent_142
+1	pou	_	SCONJ	_	_	_	_	_	_
+2	kapab	_	AUX	_	_	_	_	_	_
+3	amelyore	_	VERB	_	_	_	_	_	_
+4	sitiyasyon	_	NOUN	_	_	_	_	_	_
+5	sa	_	DET	_	_	_	_	_	_
+6	setadi	_	ADV	_	_	_	_	_	_
+7	kesyon	_	NOUN	_	_	_	_	_	_
+8	sikilasyon	_	NOUN	_	_	_	_	_	_
+9	zam	_	NOUN	_	_	_	_	_	_
+10	anndan	_	ADP	_	_	_	_	_	_
+11	tribinal	_	NOUN	_	_	_	_	_	_
+12	la	_	DET	_	_	_	_	_	_
+13	pandan	_	SCONJ	_	_	_	_	_	_
+14	dewoulman	_	NOUN	_	_	_	_	_	_
+15	seyans	_	NOUN	_	_	_	_	_	_
+16	lan	_	DET	_	_	_	_	_	_
+
+# text = byenke mwen pa kwè ke se yon bagay ki kapab
+# source = 3e09adb3-5d31-43ee-bb92-7bf9b33bebc6__58570__62485.csv
+# sent_id = sent_143
+1	byenke	_	SCONJ	_	_	_	_	_	_
+2	mwen	_	PRON	_	_	_	_	_	_
+3	pa	_	ADV	_	_	_	_	_	_
+4	kwè	_	VERB	_	_	_	_	_	_
+5	ke	_	SCONJ	_	_	_	_	_	_
+6	se	_	AUX	_	_	_	_	_	_
+7	yon	_	DET	_	_	_	_	_	_
+8	bagay	_	NOUN	_	_	_	_	_	_
+9	ki	_	PRON	_	_	_	_	_	_
+10	kapab	_	AUX	_	_	_	_	_	_
+
+# text = fode leta
+# source = 3f6777f8-fbe2-4acc-9ecf-aaa9d6500dcf__363873__364497.csv
+# sent_id = sent_144
+1	fode	_	VERB	_	_	_	_	_	_
+2	leta	_	NOUN	_	_	_	_	_	_
+
+# text = ministè finans te pran desizyon peye tout fonksyonè leta yo dirèkteman nan ministè a
+# source = 3f6777f8-fbe2-4acc-9ecf-aaa9d6500dcf__365324__369779.csv
+# sent_id = sent_145
+1	ministè	_	NOUN	_	_	_	_	_	_
+2	finans	_	NOUN	_	_	_	_	_	_
+3	te	_	AUX	_	_	_	_	_	_
+4	pran	_	VERB	_	_	_	_	_	_
+5	desizyon	_	NOUN	_	_	_	_	_	_
+6	peye	_	VERB	_	_	_	_	_	_
+7	tout	_	DET	_	_	_	_	_	_
+8	fonksyonè	_	NOUN	_	_	_	_	_	_
+9	leta	_	NOUN	_	_	_	_	_	_
+10	yo	_	DET	_	_	_	_	_	_
+11	dirèkteman	_	ADV	_	_	_	_	_	_
+12	nan	_	ADP	_	_	_	_	_	_
+13	ministè	_	NOUN	_	_	_	_	_	_
+14	a	_	DET	_	_	_	_	_	_
+
+# text = desizyon sa a rantre nan kad refòm gouvènman ap mennen pou rann fonksyon piblik la vin pi fò
+# source = 3f6777f8-fbe2-4acc-9ecf-aaa9d6500dcf__370167__375229.csv
+# sent_id = sent_146
+1	desizyon	_	NOUN	_	_	_	_	_	_
+2	sa	_	PRON	_	_	_	_	_	_
+3	a	_	DET	_	_	_	_	_	_
+4	rantre	_	VERB	_	_	_	_	_	_
+5	nan	_	ADP	_	_	_	_	_	_
+6	kad	_	NOUN	_	_	_	_	_	_
+7	refòm	_	NOUN	_	_	_	_	_	_
+8	gouvènman	_	NOUN	_	_	_	_	_	_
+9	ap	_	AUX	_	_	_	_	_	_
+10	mennen	_	VERB	_	_	_	_	_	_
+11	pou	_	SCONJ	_	_	_	_	_	_
+12	rann	_	VERB	_	_	_	_	_	_
+13	fonksyon	_	NOUN	_	_	_	_	_	_
+14	piblik	_	NOUN	_	_	_	_	_	_
+15	la	_	DET	_	_	_	_	_	_
+16	vin	_	VERB	_	_	_	_	_	_
+17	pi	_	ADV	_	_	_	_	_	_
+18	fò	_	ADJ	_	_	_	_	_	_
+
+# text = tout dispozisyon deja pran pou rekonstwi wout dèlma selon minis finans lan frèd jozèf minis jozèf endike etid yo prèske fini travay yo ap kòmanse apati dezyèm semèn mwa jiyè a mesye frèd jozèf presize travay konstriksyon yo ap fèt sòti kafou aviyasyon pou rive petyonvil lajan pou rekonstri wout dèlma ap sòti nan trevo piblik lan daprè minis jozèf li ajoute y ap pwofite pou mete adoken nan tout ri ki pasalte ki vin frape sou woto wout dèlma
+# source = 3f6777f8-fbe2-4acc-9ecf-aaa9d6500dcf__381440__408997.csv
+# sent_id = sent_147
+1	tout	_	DET	_	_	_	_	_	_
+2	dispozisyon	_	NOUN	_	_	_	_	_	_
+3	deja	_	ADV	_	_	_	_	_	_
+4	pran	_	VERB	_	_	_	_	_	_
+5	pou	_	SCONJ	_	_	_	_	_	_
+6	rekonstwi	_	VERB	_	_	_	_	_	_
+7	wout	_	NOUN	_	_	_	_	_	_
+8	dèlma	_	PROPN	_	_	_	_	_	_
+9	selon	_	ADP	_	_	_	_	_	_
+10	minis	_	NOUN	_	_	_	_	_	_
+11	finans	_	NOUN	_	_	_	_	_	_
+12	lan	_	DET	_	_	_	_	_	_
+13	frèd	_	PROPN	_	_	_	_	_	_
+14	jozèf	_	PROPN	_	_	_	_	_	_
+15	minis	_	NOUN	_	_	_	_	_	_
+16	jozèf	_	PROPN	_	_	_	_	_	_
+17	endike	_	VERB	_	_	_	_	_	_
+18	etid	_	NOUN	_	_	_	_	_	_
+19	yo	_	DET	_	_	_	_	_	_
+20	prèske	_	ADV	_	_	_	_	_	_
+21	fini	_	VERB	_	_	_	_	_	_
+22	travay	_	NOUN	_	_	_	_	_	_
+23	yo	_	DET	_	_	_	_	_	_
+24	ap	_	AUX	_	_	_	_	_	_
+25	kòmanse	_	VERB	_	_	_	_	_	_
+26	apati	_	ADP	_	_	_	_	_	_
+27	dezyèm	_	ADJ	_	_	_	_	_	_
+28	semèn	_	NOUN	_	_	_	_	_	_
+29	mwa	_	NOUN	_	_	_	_	_	_
+30	jiyè	_	NOUN	_	_	_	_	_	_
+31	a	_	DET	_	_	_	_	_	_
+32	mesye	_	NOUN	_	_	_	_	_	_
+33	frèd	_	PROPN	_	_	_	_	_	_
+34	jozèf	_	PROPN	_	_	_	_	_	_
+35	presize	_	ADJ	_	_	_	_	_	_
+36	travay	_	NOUN	_	_	_	_	_	_
+37	konstriksyon	_	NOUN	_	_	_	_	_	_
+38	yo	_	DET	_	_	_	_	_	_
+39	ap	_	AUX	_	_	_	_	_	_
+40	fèt	_	VERB	_	_	_	_	_	_
+41	sòti	_	NOUN	_	_	_	_	_	_
+42	kafou	_	PROPN	_	_	_	_	_	_
+43	aviyasyon	_	PROPN	_	_	_	_	_	_
+44	pou	_	SCONJ	_	_	_	_	_	_
+45	rive	_	VERB	_	_	_	_	_	_
+46	petyonvil	_	PROPN	_	_	_	_	_	_
+47	lajan	_	NOUN	_	_	_	_	_	_
+48	pou	_	SCONJ	_	_	_	_	_	_
+49	rekonstri	_	NOUN	_	_	_	_	_	_
+50	wout	_	NOUN	_	_	_	_	_	_
+51	dèlma	_	PROPN	_	_	_	_	_	_
+52	ap	_	AUX	_	_	_	_	_	_
+53	sòti	_	VERB	_	_	_	_	_	_
+54	nan	_	ADP	_	_	_	_	_	_
+55	trevo	_	NOUN	_	_	_	_	_	_
+56	piblik	_	ADJ	_	_	_	_	_	_
+57	lan	_	DET	_	_	_	_	_	_
+58	daprè	_	ADP	_	_	_	_	_	_
+59	minis	_	NOUN	_	_	_	_	_	_
+60	jozèf	_	PROPN	_	_	_	_	_	_
+61	li	_	PRON	_	_	_	_	_	_
+62	ajoute	_	VERB	_	_	_	_	_	_
+63	y	_	PRON	_	_	_	_	_	_
+64	ap	_	AUX	_	_	_	_	_	_
+65	pwofite	_	VERB	_	_	_	_	_	_
+66	pou	_	SCONJ	_	_	_	_	_	_
+67	mete	_	VERB	_	_	_	_	_	_
+68	adoken	_	NOUN	_	_	_	_	_	_
+69	nan	_	ADP	_	_	_	_	_	_
+70	tout	_	DET	_	_	_	_	_	_
+71	ri	_	NOUN	_	_	_	_	_	_
+72	ki	_	PRON	_	_	_	_	_	_
+73	pasalte	_	NOUN	_	_	_	_	_	_
+74	ki	_	PRON	_	_	_	_	_	_
+75	vin	_	VERB	_	_	_	_	_	_
+76	frape	_	VERB	_	_	_	_	_	_
+77	sou	_	ADP	_	_	_	_	_	_
+78	woto	_	NOUN	_	_	_	_	_	_
+79	wout	_	NOUN	_	_	_	_	_	_
+80	dèlma	_	PROPN	_	_	_	_	_	_
+
+# text = gouvèneman sou enstigasyon prezidan an ap fè anpil efò o nivo enfrastrikti woutyè atravè le peyi pou w ap konstwi adwat agoch n ap eseye fè wout
+# source = 3f6777f8-fbe2-4acc-9ecf-aaa9d6500dcf__409115__418953.csv
+# sent_id = sent_148
+1	gouvèneman	_	NOUN	_	_	_	_	_	_
+2	sou	_	ADP	_	_	_	_	_	_
+3	enstigasyon	_	NOUN	_	_	_	_	_	_
+4	prezidan	_	NOUN	_	_	_	_	_	_
+5	an	_	DET	_	_	_	_	_	_
+6	ap	_	AUX	_	_	_	_	_	_
+7	fè	_	VERB	_	_	_	_	_	_
+8	anpil	_	ADJ	_	_	_	_	_	_
+9	efò	_	NOUN	_	_	_	_	_	_
+10	o	_	ADP	_	_	_	_	_	_
+11	nivo	_	NOUN	_	_	_	_	_	_
+12	enfrastrikti	_	NOUN	_	_	_	_	_	_
+13	woutyè	_	ADJ	_	_	_	_	_	_
+14	atravè	_	ADP	_	_	_	_	_	_
+15	le	_	DET	_	_	_	_	_	_
+16	peyi	_	NOUN	_	_	_	_	_	_
+17	pou	_	SCONJ	_	_	_	_	_	_
+18	w	_	PRON	_	_	_	_	_	_
+19	ap	_	AUX	_	_	_	_	_	_
+20	konstwi	_	VERB	_	_	_	_	_	_
+21	adwat	_	ADV	_	_	_	_	_	_
+22	agoch	_	ADV	_	_	_	_	_	_
+23	n	_	PRON	_	_	_	_	_	_
+24	ap	_	AUX	_	_	_	_	_	_
+25	eseye	_	VERB	_	_	_	_	_	_
+26	fè	_	VERB	_	_	_	_	_	_
+27	wout	_	NOUN	_	_	_	_	_	_
+
+# text = pòtoprens la tou se on preyokipasyon e tè dèlma
+# source = 3f6777f8-fbe2-4acc-9ecf-aaa9d6500dcf__419611__422952.csv
+# sent_id = sent_149
+1	pòtoprens	_	PROPN	_	_	_	_	_	_
+2	la	_	DET	_	_	_	_	_	_
+3	tou	_	ADV	_	_	_	_	_	_
+4	se	_	AUX	_	_	_	_	_	_
+5	on	_	DET	_	_	_	_	_	_
+6	preyokipasyon	_	NOUN	_	_	_	_	_	_
+7	e	_	CCONJ	_	_	_	_	_	_
+8	tè	_	NOUN	_	_	_	_	_	_
+9	dèlma	_	PROPN	_	_	_	_	_	_
+
+# text = se yon kokenn preyokipasyon
+# source = 3f6777f8-fbe2-4acc-9ecf-aaa9d6500dcf__423661__425112.csv
+# sent_id = sent_150
+1	se	_	AUX	_	_	_	_	_	_
+2	yon	_	DET	_	_	_	_	_	_
+3	kokenn	_	ADJ	_	_	_	_	_	_
+4	preyokipasyon	_	NOUN	_	_	_	_	_	_
+
+# text = nan leta l rive la a koulye a
+# source = 3f6777f8-fbe2-4acc-9ecf-aaa9d6500dcf__425298__426851.csv
+# sent_id = sent_151
+1	nan	_	ADP	_	_	_	_	_	_
+2	leta	_	NOUN	_	_	_	_	_	_
+3	l	_	PRON	_	_	_	_	_	_
+4	rive	_	VERB	_	_	_	_	_	_
+5	la	_	ADV	_	_	_	_	_	_
+6	a	_	DET	_	_	_	_	_	_
+7	koulye	_	ADV	_	_	_	_	_	_
+8	a	_	DET	_	_	_	_	_	_
+
+# text = on sèl dispozisyon k gen pou pran
+# source = 3f6777f8-fbe2-4acc-9ecf-aaa9d6500dcf__426952__428572.csv
+# sent_id = sent_152
+1	on	_	DET	_	_	_	_	_	_
+2	sèl	_	ADJ	_	_	_	_	_	_
+3	dispozisyon	_	NOUN	_	_	_	_	_	_
+4	k	_	PRON	_	_	_	_	_	_
+5	gen	_	VERB	_	_	_	_	_	_
+6	pou	_	SCONJ	_	_	_	_	_	_
+7	pran	_	VERB	_	_	_	_	_	_
+
+# text = e gouvènman an pran-l
+# source = 3f6777f8-fbe2-4acc-9ecf-aaa9d6500dcf__428875__429871.csv
+# sent_id = sent_153
+1	e	_	CCONJ	_	_	_	_	_	_
+2	gouvènman	_	NOUN	_	_	_	_	_	_
+3	an	_	DET	_	_	_	_	_	_
+4	pran	_	VERB	_	_	_	_	_	_
+5	l	_	PRON	_	_	_	_	_	_
+
+# text = se reyabilite dèlma konpleka
+# source = 3f6777f8-fbe2-4acc-9ecf-aaa9d6500dcf__430343__431879.csv
+# sent_id = sent_154
+1	se	_	AUX	_	_	_	_	_	_
+2	reyabilite	_	VERB	_	_	_	_	_	_
+3	dèlma	_	PROPN	_	_	_	_	_	_
+4	konpleka	_	ADJ	_	_	_	_	_	_

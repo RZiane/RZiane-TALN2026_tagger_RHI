@@ -1,0 +1,9 @@
+transformers>=4.57
+torch>=2.0
+datasets
+sentencepiece
+conllu
+scikit-learn
+numpy
+pandas
+pympi-ling
