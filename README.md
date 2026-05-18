@@ -1,7 +1,6 @@
 # Étiquetage morphosyntaxique du créole haïtien parlé — TALN 2026
 
-Ce dépôt accompagne l'article *« Étiquetage morphosyntaxique de l'oral spontané en
-créole haïtien en contexte de faible ressource »* (TALN 2026). Il rassemble le code,
+Ce dépôt accompagne l'article *« Apprentissage actif pour l'annotation morphosyntaxique du créole haïtien »* (TALN 2026). Il rassemble le code,
 le notebook d'expérimentation et les ressources permettant de reproduire les
 expériences décrites dans l'article.
 
@@ -9,8 +8,8 @@ expériences décrites dans l'article.
 
 Le travail porte sur l'annotation automatique en parties du discours (POS / UPOS)
 de transcriptions de créole haïtien (HC) parlé, à partir d'un échantillon du corpus
-**Radio Haïti-Inter (RHI)** enrichi d'annotations POS manuelles, distribué dans des
-formats standards (CoNLL-U, ELAN).
+**Radio Haïti-Inter (RHI)** enrichi d'annotations POS manuelles, distribué dans un
+format standard (CoNLL-U).
 
 La chaîne de traitement repose sur :
 
